@@ -34,8 +34,11 @@ class GraphChecks(unittest.TestCase):
             return direct.union(*(parents(name) for name in direct))
         for key in ("drama_direct", "pack_tutorial_movie", "pack_piece_movie"):
             self.assertIn("share_poses", parents(key))
-        for name in ("live_cards219", "pack_tutorial_movie", "half_cam", "materials"):
-            self.assertIn(name, parents("actor_mips"))
+        for name in ("live_cards219", "pack_tutorial_movie", "contest_motion213", "pack_piece_movie"):
+            self.assertIn("faces", parents(name))
+        self.assertIn("materials", parents("actor_mips"))
+        self.assertIn("combo_motion", parents("flow_mesh"))
+        self.assertIn("compact_banks", parents("actor_mips"))
         for name in ("pack_poses", "half_cam", "alt", "actor_mips"):
             self.assertIn(name, parents("gaze"))
         for name in ("pack_battle", "pack_rocket", "pack_form_audio"):

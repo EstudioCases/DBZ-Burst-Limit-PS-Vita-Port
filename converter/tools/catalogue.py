@@ -8,3 +8,9 @@ def lookup(name):
     if not name.replace('_','').isalnum():
         raise ValueError('Invalid table')
     return json.loads((INDEX/(name+'.json')).read_bytes())
+
+
+def bank_path(build, logical):
+    # Animation writers retain stable access to build/data/*.bvg (BVG3/4).
+    # All final BVG5 files live separately until copied into the Vita layout.
+    return build / "bvg5" / Path(logical).name if logical.endswith(".bvg") else build / logical

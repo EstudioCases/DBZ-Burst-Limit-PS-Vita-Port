@@ -9,6 +9,8 @@ import struct
 import subprocess
 import zipfile
 
+from catalogue import bank_path
+
 HERE = Path(__file__).resolve().parent
 WORK = HERE.parent
 BUILD = HERE / "build"
@@ -145,7 +147,7 @@ def assemble(source, destination, progress):
     count = 0
     for target in PAYLOAD:
         name = target[len(PREFIX):]
-        source_file, output_file = BUILD / name, stage / target
+        source_file, output_file = bank_path(BUILD, name), stage / target
         size, expected = FILES[name]
         output_file.parent.mkdir(parents=True, exist_ok=True)
         if not output_file.exists():

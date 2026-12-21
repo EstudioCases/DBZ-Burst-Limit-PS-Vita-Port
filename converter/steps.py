@@ -49,11 +49,11 @@ def recipe(source: Path, workers=2):
     add("share_poses", 2, "", "wardrobe")
     add("combo_motion", 55, "% --workers @", "share_poses")
     chain("toon faces materials face_mips", [23, 26, 22, 38], "share_poses")
-    add("flow_mesh", 24, "% --generate", "face_mips")
+    add("flow_mesh", 24, "% --generate", "face_mips combo_motion")
     add("nap", 2, after="flow_mesh")
     add("compact_banks", 248, "--data build/data --models tests/models.tsv --base build/blm "
         "--forms build/blm --archive % --out build/bvg5 --report tests/banks.tsv", "combo_motion")
-    add("actor_mips", 28, after="compact_banks nap impact_motion crush pack_tutorial_movie half_cam live_cards219")
+    add("actor_mips", 28, after="compact_banks nap")
     add("alt", 26, after="actor_mips")
     add("gaze", 40, after="pack_poses alt half_cam")
 
@@ -74,7 +74,8 @@ def recipe(source: Path, workers=2):
     add("crush", 38, "% --crush219 --workers @", "pack_ki206", "pack_ki206")
     chain("ki_throw pack_taunt207 ult_motion216 pack_pursuit tutorial_pose",
           [22, 43, 26, 65, 12], "crush pack_throws")
-    chain("sky_pose214 sky_motion212 contest_motion213", [20, 64, 91], "combo_motion")
+    chain("sky_pose214 sky_motion212", [20, 64], "combo_motion")
+    add("contest_motion213", 91, after="sky_motion212 faces")
 
     group = "menus"
     add("pack_ui", 1, "% build/data/logos.blu --scene logos")
@@ -104,7 +105,7 @@ def recipe(source: Path, workers=2):
           [40, 55, 58, 28, 45], "drama_text share_poses")
     add("pack_spx", 36, "% --out build/data/spx.nau", "dialogue")
     chain("pack_piece_movie piece208 live_cards219", [81, 69, 53], "faces drama_shared")
-    add("pack_tutorial_movie", 15, after="dialogue share_poses")
+    add("pack_tutorial_movie", 15, after="dialogue faces")
 
     group = "audio"
     add("pack_menu_audio", 1, "$ build/data/menu.nau")

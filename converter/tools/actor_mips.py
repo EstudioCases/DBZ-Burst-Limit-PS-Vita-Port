@@ -241,7 +241,7 @@ def main():
         fp.write(bytes(244));offsets=[fp.tell()]
         for i,row in enumerate(models):
             check(i==int(row['model']),'model order')
-            nv,checked=one(args.base/'build/data',archive,row,fp)
+            nv,checked=one(args.base/'build/bvg5',archive,row,fp)
             report.extend(checked)
             check(fp.tell()==offsets[-1]+BANK_BYTES+nv*12,i)
             offsets.append(fp.tell())

@@ -22,17 +22,6 @@ def environment():
                 PYTHONDONTWRITEBYTECODE="1", NUMBA_CACHE_DIR=str(scratch / "cache"))
 
 
-def install_models():
-    files = sorted((HERE / "build/bvg5").glob("*.bvg"))
-    if len(files) != 58:
-        raise ValueError(f"{len(files)}/58 BVG5")
-    for item in files:
-        with item.open("rb") as f:
-            if f.read(4) != b"BVG5":
-                raise ValueError(item.name)
-        os.replace(item, HERE / "build/data" / item.name)
-
-
 def execute(task, env):
     command = [sys.executable, "-I", "-B", "-u", "-X", "utf8", *task.args]
     log = HERE.parent / "logs" / (task.name + ".log")
@@ -78,8 +67,6 @@ def run(source, parallel, workers, progress):
                     break
                 if len(active) >= parallel:
                     break
-                if key == "actor_mips":
-                    install_models()
                 item = pending.pop(key)
                 active[pool.submit(execute, item, env)] = (key, time.monotonic())
             report()

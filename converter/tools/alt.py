@@ -163,7 +163,7 @@ def section(base,m,rec,geom,alt,s0,s1,mirror,tables,face):
             check(off==h[23] and cursor==len(raw),'FMP1 length')
     else:
         code=int(rec['code']);aid=int(rec['actor'])
-        with (data/(f'form{aid}_{code}.bvg' if code else f'fighter{aid}.bvg')).open('rb') as f:
+        with (data.parent/'bvg5'/(f'form{aid}_{code}.bvg' if code else f'fighter{aid}.bvg')).open('rb') as f:
             tag,nv,ni,_,w,h,rw,rh=HEADER.unpack(f.read(HEADER.size))
             check(tag==b'BVG5' and nv==len(raw),'MIP1 length')
             f.seek(MAP.size+w*h,1)

@@ -30,6 +30,23 @@ class PackageChecks(unittest.TestCase):
             self.assertNotIn("..", name)
             self.assertNotIn(Path(name).suffix, {".xex", ".sav", ".tro0", ".tro1", ".iso", ".cpk"})
 
+    def test_animation_inputs_and_final_models_remain_separate(self):
+        # A previous build replaced an animation input when a worker still had it open.
+        from catalogue import bank_path
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "data").mkdir()
+            (root / "bvg5").mkdir()
+            working = root / "data/form0_32.bvg"
+            working.write_bytes(b"BVG4 work")
+            with working.open("rb") as animation:
+                selected = bank_path(root, "data/form0_32.bvg")
+                self.assertEqual(selected, root / "bvg5/form0_32.bvg")
+                selected.write_bytes(b"BVG5 final")
+                self.assertEqual(animation.read(), b"BVG4 work")
+                self.assertEqual(selected.read_bytes(), b"BVG5 final")
+            self.assertEqual(bank_path(root, "data/faces.bin"), root / "data/faces.bin")
+
     def test_selected_destination_is_not_replaced(self):
         import runner
         with tempfile.TemporaryDirectory() as folder:

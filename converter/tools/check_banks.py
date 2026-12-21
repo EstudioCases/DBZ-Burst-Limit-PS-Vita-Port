@@ -4,6 +4,7 @@ from pathlib import Path
 import struct
 import re
 import zipfile
+from catalogue import bank_path
 if __package__:
     from .posebank import HEADER,MAP,validate_table
 else:
@@ -368,7 +369,7 @@ def validate_assets():
     frames=[0]*108
     if not title_ok((APP/'sce_sys/param.sfo').read_bytes()):raise ValueError('TITLE_ID incorrecto')
     for rel in files()[1:]:
-        item=APP/rel
+        item=bank_path(APP,rel)
         size=item.stat().st_size
         if not size:raise ValueError(rel)
         if rel in ('data/fx0.ubc','data/fx1.ubc') and size!=4194304:raise ValueError(rel)
