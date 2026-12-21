@@ -1,0 +1,138 @@
+"""Add BUCPT_CONTA roots 1,3,4,5 to the unused parts of battle*.rgba."""
+from pathlib import Path
+import argparse
+import re
+from PIL import Image
+from battle import W,H,LANG
+from ui import Cpk,load_ui
+from battle import W,H
+import numpy as np
+def reserve(layout, tiles):
+    filled=np.zeros((H,W),np.uint8)
+    for x,y,w,h in layout:
+        filled[y-1:y+h+1,x-1:x+w+1]=1
+    slots=[None]*len(tiles)
+    for i,src in sorted(enumerate(tiles),key=lambda x:-x[1].height):
+        ww,hh=src.width+2,src.height+2
+        a=np.pad(filled,((1,0),(1,0))).cumsum(0,dtype=np.int32).cumsum(1,dtype=np.int32)
+        free=(a[hh:,ww:]-a[:-hh,ww:]-a[hh:,:-ww]+a[:-hh,:-ww])==0
+        if not free.any():raise ValueError((i,src.size))
+        y,x=divmod(int(np.argmax(free)),free.shape[1])
+        filled[y:y+hh,x:x+ww]=1
+        slots[i]=(x+1,y+1,src.width,src.height)
+    return slots
+def pieces(k):
+    s=[k[3].pixels().crop((i,0,i+70,70)) for i in (70,140)]
+    for j in range(8):
+        x=j%4*64;y=j//4*128
+        s.append(k[4].pixels().crop((x,y,x+64,y+128)))
+    return s
+
+
+def orb(ki):
+    out=[]
+    for j,key in enumerate((84,83,85)):
+        cycle=(20,25,20)[j]
+        uv=((140,0,210,70),(70,0,140,70),(0,0,70,70))[j]
+        for tick in range(cycle):
+            q=ki.sample(1,tick)[j]
+            r=ki.sample(3,tick)[j]
+            assert q.slot==r.slot==3 and q.uv==r.uv==uv and q.action==key
+            assert np.allclose(np.array(q.xy)+(1128,0),r.xy)
+            assert q.rgba==r.rgba and q.blend==r.blend and not q.tint[3]
+            width=q.xy[1][0]-q.xy[0][0]
+            assert abs(width-(q.xy[2][1]-q.xy[0][1]))<1.e-5
+            out.append((round(width*128),q.blend,*(round(c*255) for c in q.rgba)))
+    for n in range(100):
+        q=ki.sample(1,n)
+        for j in range(3):
+            assert q[j]==ki.sample(1,n%(20,25,20)[j])[j]
+    return out
+
+
+def bolt(ki,boxes):
+    keys=[]
+    for root in (4,5):
+        for tick in (0,4,8,12):
+            q=ki.sample(root,tick)
+            assert len(q)==3 and all(q==ki.sample(root,tick+t)for t in (1,2,3,16))
+            for p in q:
+                assert p.slot==4 and p.blend==2 and p.rgba==(1.,)*4
+                u,v,r,b=p.uv
+                ix=2+int(min(v,b)//128)*4+int(min(u,r)//64)
+                assert abs(r-u)==64 and abs(b-v)==128
+                # Position the four corners of the alpha crop directly on
+                # the oriented AMA quad. Keep the texture rect unmirrored.
+                a,x,y=np.array(p.xy)[[0,1,3]]
+                l,t,w,h=boxes[ix]
+                u-=min(u,r);v-=min(v,b)
+                coords=[]
+                for px,py in ((l,t),(l+w,t),(l+w,t+h),(l,t+h)):
+                    pos=a+(x-a)*(px-u)/(p.uv[2]-p.uv[0])+(y-a)*(py-v)/(p.uv[3]-p.uv[1])
+                    coords.extend(round(i*16)for i in pos)
+                assert all(-32768<=i<32768 for i in coords)
+                keys.append((ix,*coords))
+    return keys
+
+
+def bake(path,source,output):
+    cpk=Cpk(path)
+    text=(source/'vita/battle_tiles.inc').read_text('ascii')
+    table=text.split('battleRects[5][BT_COUNT]={')[1].strip().splitlines()[:5]
+    assert len(table)==len(LANG)==5
+    output.mkdir(parents=True,exist_ok=True)
+    (output/'build/data').mkdir(parents=True,exist_ok=True)
+    (output/'vita').mkdir(parents=True,exist_ok=True)
+    allcoords=[]
+    for j,line in enumerate(table):
+        layout=[tuple(map(int,t))for t in re.findall(r'{(\d+),(\d+),(\d+),(\d+)}',line)]
+        assert len(layout)==72
+        ki,k=load_ui(cpk,'BUCPT_CONTA',LANG[j])
+        art=pieces(k)
+        tiles=[]
+        boxes=[]
+        for img in art:
+            x,y,r,b=img.getbbox()
+            # Retain the nearest transparent pixel for antialias filtering.
+            x=max(0,x-1); y=max(0,y-1)
+            r=min(r+1,img.width); b=min(b+1,img.height)
+            tiles.append(img.crop((x,y,r,b)))
+            boxes.append((x,y,r-x,b-y))
+        if not j:orbs=orb(ki);arcs=bolt(ki,boxes);trim=boxes
+        else:assert orbs==orb(ki) and arcs==bolt(ki,boxes) and trim==boxes
+        slots=reserve(layout,tiles)
+        file=Path('build/data')/f'battle{j}.rgba'
+        raw=(source/file).read_bytes()
+        atlas=bytearray(raw)
+        pixels=np.frombuffer(atlas,np.uint8).reshape((H,W,4))
+        for (x,y,w,h),img in zip(slots,tiles):
+            placement=np.pad(np.asarray(img),((1,1),(1,1),(0,0)),mode='edge')
+            scope=pixels[y-1:y+h+1,x-1:x+w+1]
+            assert not scope.any() or np.array_equal(scope,placement),(j,x,y,w,h)
+            scope[:]=placement
+        prev=np.frombuffer(raw,np.uint8).reshape((H,W,4))
+        for x,y,w,h in layout:
+            assert np.array_equal(prev[y-1:y+h+1,x-1:x+w+1],pixels[y-1:y+h+1,x-1:x+w+1])
+        allcoords.append(slots)
+        (output/file).write_bytes(atlas)
+        print(LANG[j],len(layout),'legacy tiles unchanged, added',len(slots),'tiles, GPU size',len(atlas))
+    def row(x):return '{'+','.join(map(str,x))+'}'
+    c=['/* Generated by tools/pack_spark_hud.py from BUCPT_CONTA. */',
+       'static const BattleTile btOrbTex[5][10]={']
+    c+=['    {'+','.join(row(s) for s in slots)+'},'for slots in allcoords]
+    c+=['};','static const unsigned char btOrbTrim[2][4]={'+','.join(map(row,trim[:2]))+'};',
+        'typedef struct {unsigned short span;unsigned char blend,r,g,b,a;} BtOrbLayer;',
+        'static const BtOrbLayer btOrbFrames[65]={']
+    c+=['    '+row(p)+','for p in orbs]
+    c+=['};','static const short btSparkArcs[24][9]={']
+    c+=['    '+row(p)+','for p in arcs]
+    c+=['};','']
+    (output/'vita/spark_hud.h').write_text('\n'.join(c),'ascii')
+
+if __name__=='__main__':
+    ap=argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('cpk',type=Path)
+    ap.add_argument('--source',type=Path,default=Path('.'))
+    ap.add_argument('--output',type=Path,default=Path('.'))
+    args=ap.parse_args()
+    bake(args.cpk,args.source,args.output)

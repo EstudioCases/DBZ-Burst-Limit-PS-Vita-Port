@@ -1,0 +1,794 @@
+{
+  "data/hud.rgba": [
+    2097152,
+    "e0209a040942ca8ba6e9aff26a5bc66c5d2d3e4a6abb97e422988779006cabf8"
+  ],
+  "data/combat.nau": [
+    20787758,
+    "c8bdbf3b422ccec2cc4b43a1cb099a0e00e65cd3490a0fb29fc48f89b55baf62"
+  ],
+  "data/logos.blu": [
+    2552528,
+    "0cd40589e7c4f62344ed48a8993ebea0649fc7f174a25a809a0d64a4629e34ea"
+  ],
+  "data/OPENING.mp4": [
+    59111066,
+    "80557fa6f5508493eee0c30953e91d74f8223a76ab30ada17cf67816caf9266e"
+  ],
+  "data/ENDING.mp4": [
+    152844687,
+    "148c26133755e3e6707d59240e65908a8fc6b0433c29169512c83acb6c116e8e"
+  ],
+  "data/ENDING2.mp4": [
+    156210786,
+    "cb3cdc9ed527df4436aa684907b8a345fdafc752ba85054902496bdef35d9637"
+  ],
+  "data/ENDING3.mp4": [
+    26028682,
+    "4ef23c0c0ebbfdb02345dd0e10aaff89209304e0cc7de52155dd01177d6dd3a9"
+  ],
+  "data/title.blu": [
+    17744504,
+    "dfccaf42f29d10135faefadf1ad4a5a679ac530130bcd7840bd3230cacf9b92f"
+  ],
+  "data/title_start.blu": [
+    196244,
+    "d6e38340618f68179207dcd58b5c8a77a042280096add71ff2efeda2715ee62f"
+  ],
+  "data/main.pal": [
+    25067520,
+    "eeba10a3d6dad6fd80bfa35e936b1ec95d82db271ce32f585cfc6559370645bd"
+  ],
+  "data/scene_light.bin": [
+    2101568,
+    "089683f9ffac5893a6f1dc8d9d5585b9aee6bc2f66d78de71964f8cc8752f1de"
+  ],
+  "data/faces.bin": [
+    166407588,
+    "ccbe2fd0db51759191fdc8e1a50cc581ac34b001ad0cbd7840c3a0f794a1bd2a"
+  ],
+  "data/impact.amv": [
+    999198928,
+    "fe60167dcd1a55f5c5f2cfa8170e3ead374fb7943f59647460e3d084fbe459e0"
+  ],
+  "data/toon.bin": [
+    439688,
+    "1ce4a449c723085ceb843fbe9f5c2d0aa7d19c7aedf44fc44bb6c82192971c80"
+  ],
+  "data/bl_motion_joints.bin": [
+    26599564,
+    "f1eeec8ddfef952988bcad98f6dfab9565f6c0d5a8a1d9cc828a6de3ff46ef5f"
+  ],
+  "data/bl_body_joints.f32": [
+    3925440,
+    "634893c4a758abd94418bb957bd0a37ce9149882caa40bca7ff439ff4c592e1d"
+  ],
+  "data/combos.amv": [
+    1520818652,
+    "694e3fdcae66efdbabf215c2a81197e10fd1727c94e31e9fa6d5776d5fb1cde1"
+  ],
+  "data/battle.nau": [
+    26089762,
+    "aec224993057ca8ebbd203a4b99a99d2aab2fcc1025654c4f17bcab6cf64aaf6"
+  ],
+  "data/scenes.mot": [
+    362044952,
+    "dc6dfcbc7d813acf443064fd2691c71e9800ee9bcc49072300e94a5c48775145"
+  ],
+  "data/shared.mot": [
+    685342736,
+    "0f39b3580ca39bb9805ee5a2f14c248a5ed969325d11600002f3cb8f79ee4a00"
+  ],
+  "data/flow.bnd": [
+    1211004,
+    "62e0f0bb62ce1402dec9e881f61e07d6d41778485cad82529495089a89f4446a"
+  ],
+  "data/lines.zstx": [
+    5344680,
+    "168e8d5112f17c113cdd8ac429042cba83d6106041ed803c4bd0a85723355136"
+  ],
+  "data/dialogue.bin": [
+    137762115,
+    "69cb29978efb04ebea0643a7616e3dd95574cd3bb196c3bf02673145b0185e89"
+  ],
+  "data/pal_bgm.nau": [
+    144834560,
+    "8f386ad0800f02b4d7e486b21a5be02c79b7266f2a37af9868341dccebb73d9e"
+  ],
+  "data/combat_jp.nau": [
+    20910734,
+    "12fb93720d8a156a4f911604a8d0b2b69757ad4947ac48f354a1d98cfd9edf7c"
+  ],
+  "data/select.ubc": [
+    33559348,
+    "916536bd326cf14c5acb8a49f62c411948b7e4eb728250fa30ea69b7ed11fecc"
+  ],
+  "data/room.rgba": [
+    2088960,
+    "3e50ef0817f465480a1de589a5f63214ea6b6f2a5396726a693de92e148dea6d"
+  ],
+  "data/zmap.ubc": [
+    29362504,
+    "caefda4a775177d7b2a2d09a4a8848ca4ea8e28e09d9c704ee0350f31c39ad4d"
+  ],
+  "data/zchron.bin": [
+    66383188,
+    "98a93e4b7fbd9366c5f545c902ce985cc6b11f8911ddef0a18b64a79d4e88f13"
+  ],
+  "data/main_motion.pal": [
+    25165824,
+    "8407a663f01e6e84a54f316904bcb3d6d616f26343b8332e2384ae4bd172c1db"
+  ],
+  "data/tutorial.nau": [
+    18272502,
+    "7b54b061a6d82c51e5472ba24f929ccc78669a6fda098199ae3fe9436025b58f"
+  ],
+  "data/tutorial.ubc": [
+    28311552,
+    "14b3779aa6db5ac474ae466959b98a48faa502ae4fad07f32640fed87808460b"
+  ],
+  "data/tutorial.mot": [
+    37233880,
+    "5a2804ae0e45d5e5ca2063a8495a08e4271e9ba70dec5ee498e3c1d54bed5cc6"
+  ],
+  "data/tutorial_dub.nau": [
+    3549037,
+    "3472b1468486631b523b49221650cbfc89c08b8b44b20db56d8e3236e9b9cb72"
+  ],
+  "data/tutorial_pose.bmv": [
+    9189268,
+    "46ca454585ec40fc8aa6fc3340480aa3256f4243e1e0d7f1390e32e6e935aeec"
+  ],
+  "data/loadout.bin": [
+    20973760,
+    "da8e06d4fe1b5803e4e6b8ec8e6d9cd433aadae53f228c16639b46294bf7acd4"
+  ],
+  "data/battle0.rgba": [
+    2359296,
+    "0582db3062bc707babbf5d7b8bd98a17b95203ca6e0d34ce9d2b7720abb3f615"
+  ],
+  "data/battle1.rgba": [
+    2359296,
+    "7f31de539b689c1fc2b8aad258189285af6a4aecd21ad3c71921543a1ca1679d"
+  ],
+  "data/battle2.rgba": [
+    2359296,
+    "eb539c8a2a783f740e6c1c456d9ae1e2580dd31ce77b50a2338633f3c179df61"
+  ],
+  "data/battle3.rgba": [
+    2359296,
+    "61f7e0df565237c5399ca65c053cbe6e9499bb22c44ea8090fe44fc91db82153"
+  ],
+  "data/battle4.rgba": [
+    2359296,
+    "1ed7d561e2b7fb6766a3601b4679d0500aeec3ea12a618e40b53a6f1ae78bb91"
+  ],
+  "data/panels0.bin": [
+    15730792,
+    "1e9d1b1e9708f10d8f7eac672b3045eb05bd8179895929772da50626756f4e83"
+  ],
+  "data/panels1.bin": [
+    14616680,
+    "32939cdc775ae34288c5773fc58f905cd992f6b2581662f824b6f9ee8bd7582c"
+  ],
+  "data/panels2.bin": [
+    15075432,
+    "f7c7df1dbdeca8d54f57cd9395496084f08bd5e640cc361460afac943097220e"
+  ],
+  "data/panels3.bin": [
+    15992936,
+    "7df55f8c6d13c40dfd774e08bf30bbb94cbc1311f9b089c96bc40fec0158be26"
+  ],
+  "data/panels4.bin": [
+    16517224,
+    "4b4445db935dc4b29cacdc956706175cd32dd10182f3dc55472aed781267752b"
+  ],
+  "data/menu.nau": [
+    6791924,
+    "633a06546c3a585f6f78289f7f3feac3df3cba5f0a3373ba2a88cc3c6d8896dd"
+  ],
+  "data/pal0.bin": [
+    7472176,
+    "7a660dcf239aa04fe64ac318afb60fd1a459bb1fd9a24c640f0a08dbed645b64"
+  ],
+  "data/pal1.bin": [
+    6882352,
+    "afca8ea038a6cd7df2ec9555448db005007c281b8c93a4ee9eeeb9a282008559"
+  ],
+  "data/pal2.bin": [
+    7537712,
+    "04b9221e97ce08870fbd3f885051f22ffafbb85637b25f85c9736df99de746a5"
+  ],
+  "data/pal3.bin": [
+    7734320,
+    "544386dd6d5633619707ba6ceba39a57af2309a65aee3617650f6bb7c5b9d403"
+  ],
+  "data/pal4.bin": [
+    7341104,
+    "3895d580e1629319361f94bdd6bdd87e44912ee0b49c60f560dbbd92c14cfe4e"
+  ],
+  "data/venues.rgba": [
+    3072000,
+    "a3e25aed6fae8c6c97dce6b83ed4f4e32c3c552128bcb45b6f9780bb67e41cf9"
+  ],
+  "data/portraits.ubc": [
+    9437184,
+    "704304035d814a6a8138c32517437c99fa38ac0a8e0956b29839cba36c2ae767"
+  ],
+  "data/form_faces.ubc": [
+    4194304,
+    "edce75e63142e09b6a476f93ec8b1414294a49fa16aa8cbc3b1816185895c50a"
+  ],
+  "data/materials.bin": [
+    4504992,
+    "04ecb75c426ea71bacabad78340a0dcbab8a8242d362d32eb5512913fb3954eb"
+  ],
+  "data/fx0.ubc": [
+    4194304,
+    "849d4664da9c154dbf24446d4b432595f8a1829c0485a5129e95515caa6fd1f4"
+  ],
+  "data/fx1.ubc": [
+    4194304,
+    "24bd893eea53947704e61cfab7df370e7768534661e23a9527c090b2199b88f4"
+  ],
+  "data/cameras.bin": [
+    7084520,
+    "5b21fa71fe07ff1ba90e0854ca36407a21014976337a0501e7c2c1644e163819"
+  ],
+  "data/throws.bmv": [
+    20871620,
+    "e04aa4fd2a8149623366a3d8d0f00329e8307aa8e8cb18b0bdfb9b8b1d8a856f"
+  ],
+  "data/scope.spt": [
+    115154456,
+    "dc076e21a4f9465787a93a7d343a567f47c241cce707a64097a568b3e0934e45"
+  ],
+  "data/impact_air.bin": [
+    20296340,
+    "a86a9edfb30adf325bd30eb6e2262796c36039c9ce502dc20815ae2d15019c9b"
+  ],
+  "data/select_bgm.nau": [
+    17320960,
+    "34c9e4aaa1b7bad0338e1fc3493d1a7e2af55d7b9890dbe894343f537f5a5919"
+  ],
+  "data/alt.bin": [
+    25498596,
+    "986e8b1ccc9a2fcb0d61c2efcf2df57eb366634d6dc915e8792e26aaf01f1047"
+  ],
+  "data/nap.bin": [
+    355520,
+    "65ea1c52a6f401af891a1c8cc963fed8ec959d16713b79363f10642b81846eef"
+  ],
+  "data/announce.nau": [
+    908622,
+    "f5552f6c8979054496d93bba10c18df5db9041220a261cd41cc6499ef4d35a3c"
+  ],
+  "data/interface.nau": [
+    478142,
+    "ea1491256cdbb45bce2d16d677315c1e57f64a2d34112ef084f02d043106856c"
+  ],
+  "data/ambience.nau": [
+    1268260,
+    "903b70d86f362530671d5d924a3ad9123e1336aad458d709a899d537d6970ab9"
+  ],
+  "data/ground.nau": [
+    128559,
+    "f569c1bfc9acbebeb5ed806b8855611adb5c47784418e4de48b18496ca458116"
+  ],
+  "data/spark.nau": [
+    45816,
+    "d5949a50764fd907ee70ba0c4ccab610b7c30f967946f402994f185a101bcf53"
+  ],
+  "data/spx.nau": [
+    1388994,
+    "f94a8804d358414ff71f68c94335477d3823f8030a9b0ed88f4b5d5321047fa3"
+  ],
+  "data/body.nau": [
+    378802,
+    "bcee27c822639dfa6967ecb40562253c159c74abac87057dcaac857295b52611"
+  ],
+  "data/half.cam": [
+    7084520,
+    "3cad4c8cbec65d28e78947ce7a98b908bcf8d7ba6c98a330171e22989eea845f"
+  ],
+  "data/rocket.nau": [
+    96732,
+    "b48d396191d613bd0882484d08ae148c01bf517536193633f7599009f00878df"
+  ],
+  "data/direction.amv": [
+    1576736,
+    "2b876bd73730735619da93a7bd25fcf54aa7797e3786318b2c46c8f63a15557d"
+  ],
+  "data/finish.bmv": [
+    3804796,
+    "0ec7bff60fce3d20113ec638cac47eed0126df00001ef5d521a69a8226c1d644"
+  ],
+  "data/basic.bmv": [
+    1145559388,
+    "023edca9b47e3beac2d638ec8592c0a0c1abf7b9ca4e8680f49e69101d9b9d4a"
+  ],
+  "data/basic_air.bmv": [
+    1126997100,
+    "4ab398818f7225bb1356372781467294c4a5317a9d249407fe90ebdd58c9888c"
+  ],
+  "data/actors.mip": [
+    324565060,
+    "4fe066998fd73c22ecc1fbb8a81a413a6001fed7f826a32ad721ece420ae5f58"
+  ],
+  "data/faces.mip": [
+    161932264,
+    "42f40498c9d82c2a704ea0bf10822ccd47badf0dbf83ae1b85232bb6cbc3a655"
+  ],
+  "data/poses.amv": [
+    1483156496,
+    "1d2dbcef662b39d18db64e52a9ae512d243b92eff60b5e49fe3480d22ac86260"
+  ],
+  "data/battle_lens.bin": [
+    17803336,
+    "289ff869a8779fe5d9c6319168486c030fbb76cee74f5a3b551a5d092c6897aa"
+  ],
+  "data/versus.nau": [
+    44116952,
+    "4451e79aa419e485a4218d7fea510acbe264b2b90a1b48423ffc6ed4d075c1b3"
+  ],
+  "data/sky212.gxm": [
+    33270520,
+    "b1e71dc7da3d2ee39a4bcef0e8015bafc2d269ac38e53a7c0e9c184216fb52da"
+  ],
+  "data/sky212.bmv": [
+    247337312,
+    "addc136680a7a9aaeb1fc982d08dea3ce555c079be389917d1efa8b91f4d1c11"
+  ],
+  "data/cloud212.bin": [
+    630640,
+    "c320a8691128f9a47cae2265baa833c742507d5984d50fe1b2b1e92fe5e95832"
+  ],
+  "data/sky212.bin": [
+    1721360,
+    "44ca5861087aff4b304585d7a042b4b568fefb0a0ecea4333bf1c5eac0a7f0b2"
+  ],
+  "data/sky212.nau": [
+    393444,
+    "60356fbcf6189928c61a3d77ba68e42bdd9d624e52e500b26868ae47b1809168"
+  ],
+  "data/contest213.bmv": [
+    223719660,
+    "a6022d8c811b2a882365e44ced55e285dffb7bc0cd492c5137594ec8c4d347d4"
+  ],
+  "data/contest213.nau": [
+    5070102,
+    "b640bd70ddd5da758b09ceba27bed374bb537df980234ec8075d2a419290a578"
+  ],
+  "data/sky_pose214.bmv": [
+    18289120,
+    "05b5d7235e2432eb295ded9462c188e0135a25a5c7dabdb50cef2194789b91fa"
+  ],
+  "data/ult_motion217.amv": [
+    13649076,
+    "6937cb244a078223958363b2e0d08443594a7376df669f8340c5044c0c3ba5d1"
+  ],
+  "data/bg0.gxm": [
+    9145616,
+    "1838f50e1783be2855999c57492aba9ba3e5dd1fe46b67284d5a3cf96e69b2d2"
+  ],
+  "data/bg1.gxm": [
+    9489356,
+    "6ca186db7037b861c27714209e2145507ffa67a189eadd770e2d9753ec3c9dd8"
+  ],
+  "data/bg2.gxm": [
+    9819582,
+    "ed3e43917d8406deb205fa98f7f2651ad8b640fe6ca582af3f47bb9e751658c9"
+  ],
+  "data/bg3.gxm": [
+    11242000,
+    "ff7433db85775c114895fd65d2b9697e00d7627c37a63b2630ae4ce2391363ef"
+  ],
+  "data/bg4.gxm": [
+    11699776,
+    "4f122cf4c0b06b7fd46c05d63dcd091852ad658b1626948c186a72c0d2f9b8dc"
+  ],
+  "data/bg5.gxm": [
+    10539618,
+    "61f6221d77910cdb875506c9c5d1c03a5c40e8cff0418a6dfe2d1e0030671508"
+  ],
+  "data/bg6.gxm": [
+    11585020,
+    "12bde35e381243c20a833c61f3f74d5dff33d29248b571d29376910173b75786"
+  ],
+  "data/bg7.gxm": [
+    12105824,
+    "37d51ea5faba81201f0f96726a97856f832ef830525cd37759e9bf8cb02cbfbd"
+  ],
+  "data/bg8.gxm": [
+    10410614,
+    "e5955f963984b9914dee4df5dc9525ec84edc358609a221f42eeb1f13a6c59ce"
+  ],
+  "data/bg9.gxm": [
+    10847328,
+    "b00591c002522a2fd2fc83d335c8ea27b3f3217c9f7878b41b206f286a0e9db4"
+  ],
+  "data/bg10.gxm": [
+    11464994,
+    "611f832766b722314e665946549e44e8f21ec79625615f7e3a44c245981e4132"
+  ],
+  "data/bg11.gxm": [
+    7824676,
+    "2198b76a065e9a4e991fac5dab7c9eb6117f76f14259129186d88a30ed912827"
+  ],
+  "data/bg12.gxm": [
+    9884616,
+    "b30cbd852c3b643ddebe31fb72695cda9e78cbd3650cafbd98ce4ce7ad59ff94"
+  ],
+  "data/stage.rgba": [
+    3072000,
+    "4a817dfd16d25adde2fad1df6efaee2194cb62f4f37d42dc39068119835fe643"
+  ],
+  "data/stage1.rgba": [
+    3072000,
+    "511ed10b84ae11c48282147e7333176d16cbe7aa462c94dec98a092a35728641"
+  ],
+  "data/stage2.rgba": [
+    3072000,
+    "fbf08c40bb71e0cdca5538ce7a782b09aaa2c40fb3e3542c7fdf94f681a09bf6"
+  ],
+  "data/stage3.rgba": [
+    3072000,
+    "3f3b2ead5a0adfe56c3a9efb814caab4da107b5a6be78f592b1976d0071b7ba0"
+  ],
+  "data/stage4.rgba": [
+    3072000,
+    "0d70589340e427d68752a3f191e9b6e9aeabf33a05fdd882d19f6545d07c32de"
+  ],
+  "data/stage5.rgba": [
+    3072000,
+    "8788d899022ab8dce129d714710d6cf248067299d9fe0fc9cc4aebe62b92e8bc"
+  ],
+  "data/stage6.rgba": [
+    3072000,
+    "e4264f15b51729ebd2c232af83653a993d29ab94375845fa89f5cf8d9ee21e04"
+  ],
+  "data/stage7.rgba": [
+    3072000,
+    "74452bf09b1e2b0e977bd47b929260eb0fd6b3472d3893477216e29a6cd6fbd6"
+  ],
+  "data/stage8.rgba": [
+    3072000,
+    "b6297784bdeb03b8bc05c98fb5820072fb5cfba319b6eec23a61f35a592c44cb"
+  ],
+  "data/stage9.rgba": [
+    3072000,
+    "12bef1d3f5b314ce6c2d3b8b868b17f60e6fb33e6cc2d7bf346b6cc052301bca"
+  ],
+  "data/stage10.rgba": [
+    3072000,
+    "0296e286e6071f379f8c79f4b799a70bbab180c61f4255ea7082d9bb5ed8e8c9"
+  ],
+  "data/stage11.rgba": [
+    3072000,
+    "9b7d8a44940fefeedecb6c315656e47a6086314638b91a5518897a07f472ac64"
+  ],
+  "data/stage12.rgba": [
+    3072000,
+    "5c9de72dcc726b952c55aefa17624c0228cb0a027cd47d0c90e193b6053c20c1"
+  ],
+  "data/fighter0.bvg": [
+    7612120,
+    "b547268c5fb4cc6550acc85c80ad19bfc1c14b2548e31bb4f3d02f739d2f03c2"
+  ],
+  "data/fighter1.bvg": [
+    6559048,
+    "c6eac3bfbfcc02f3ab40eb6feed687caa702ff25a4d76487adffa7bedaeaf514"
+  ],
+  "data/fighter2.bvg": [
+    7138066,
+    "ab6d1f9b01640db3f57b33486db81757c3664eec87b5abf2e33197da9caaf8dc"
+  ],
+  "data/fighter3.bvg": [
+    7008976,
+    "20882661147d43bb6706841d7a80a393ae69d121d6ab26a58db8e648f1de944b"
+  ],
+  "data/fighter4.bvg": [
+    6662674,
+    "bfa27f10907072fe5bbbe56792c204fa5c2b979a004e3855dbbb836247065e64"
+  ],
+  "data/fighter5.bvg": [
+    7079458,
+    "6e1f73491c5393d73e6746589a631d28d2c5121af6ecc6cb4286276d259fb1bb"
+  ],
+  "data/fighter6.bvg": [
+    6540952,
+    "5deda73c6d4f8b64735d1a26e2ab5f918a0c435df28016c832f4c4b2b1364f14"
+  ],
+  "data/fighter7.bvg": [
+    6817036,
+    "2930afbe819b5430f8f3cf2935c12fc8dc6ca44cb7418039774cdc6fac13c9e5"
+  ],
+  "data/fighter8.bvg": [
+    6783160,
+    "78cb69739fd08cb9a62d37067c0c6a36d4a19d8f8949beba9ab5259ce98bd4b8"
+  ],
+  "data/fighter9.bvg": [
+    7264702,
+    "b6e51584a4437ad9da1af5b71c8160e814c3b6bf989e722bc6be3407f471fcad"
+  ],
+  "data/fighter10.bvg": [
+    6808356,
+    "badd8c83cf634b9d5d69c5b70e743c2ebab790accdee1c187ebcdfd717581daf"
+  ],
+  "data/fighter11.bvg": [
+    7637178,
+    "b9b4358b0f72d1d2c08e559707c098ad282e0a49bcaa072171812c9ae4f57875"
+  ],
+  "data/fighter12.bvg": [
+    7423486,
+    "c17a1aa17840c07bc1c8ad0c8f9714d259a87592461c6323a1163e624a950e27"
+  ],
+  "data/fighter13.bvg": [
+    7521730,
+    "e1c503f45c1325288a006500ddbf8e95c2c1f48b3ca7e9cc64a6c39ed0149978"
+  ],
+  "data/fighter14.bvg": [
+    6704716,
+    "0dfef269468c80b6cf5ced48d7127589da18add0c405bde0f5d8e45d3d18d4d2"
+  ],
+  "data/fighter15.bvg": [
+    6808546,
+    "7b3de2a361062b06896abd41d459a1faf1a6e23fccc712f7b74052380946ee3c"
+  ],
+  "data/fighter16.bvg": [
+    6942628,
+    "a7aa4d71796b2c3d099bc5f23447aada04256786e56a260e027d9fc8d9de1758"
+  ],
+  "data/fighter17.bvg": [
+    6991060,
+    "4bf8060b61ca8a3d076c9ede12e947fb06bf09a4f808986b255db5f39346431e"
+  ],
+  "data/fighter18.bvg": [
+    6722608,
+    "3ca5ebc1093cab34bc8ab616b1140ee69d2803e422410bdb31690a9d876d99b2"
+  ],
+  "data/fighter19.bvg": [
+    6896680,
+    "bcd1d50f4326335476332e3e4d0847d952fc3d8e40653bb4e556f10a2c81406d"
+  ],
+  "data/fighter20.bvg": [
+    7558956,
+    "e5c005a28d1be2ea8e6a94a31d8c0e661b2fc77fd6dff7be08c858037364d062"
+  ],
+  "data/form0_1.bvg": [
+    7612120,
+    "81db377880c2266f80bdf46b471c2dfd8729d1924f723f1e6df8f035c7cdd245"
+  ],
+  "data/form0_2.bvg": [
+    7603132,
+    "eae8cb2ec56210e4a3a7e18e5c26b5cf7827fa49999048e66444a2305581949a"
+  ],
+  "data/form0_20.bvg": [
+    7285918,
+    "ec8e895fa3c141e80616302261662f6d8016e369a024cc3b40ecfbf31a499a0d"
+  ],
+  "data/form0_21.bvg": [
+    7285918,
+    "4c07e363ffdf50394e37d142b422abbced6ff1e6f7240238d39e609d9112dab1"
+  ],
+  "data/form0_22.bvg": [
+    7406970,
+    "7d3b4fcbe3baa4f5476474a73d5f16e545c9b48c639e323082e81f16451af538"
+  ],
+  "data/form0_30.bvg": [
+    7616068,
+    "d0b32cb17c6c0c9ca92b95290adb56bea1f9d4149dcfcaf32393a2575ea78079"
+  ],
+  "data/form0_31.bvg": [
+    7616068,
+    "4f9b072706d394b79fcabda07044107d6578c22cfcc9fdc4f91d44ae1e3ef26c"
+  ],
+  "data/form0_32.bvg": [
+    7607140,
+    "c58b296fd1c91e82664f0f779834692ef0c07f2c3ada72f1863f1bc757ba1979"
+  ],
+  "data/form1_1.bvg": [
+    6565294,
+    "ee84d6a058ed7a2daea87a511c596b603ea5ae264c04598eba65b342590ea3de"
+  ],
+  "data/form1_2.bvg": [
+    6566026,
+    "217506b9ce14a0b8b83c890669e252e6f99a97374a80e902754ce29dce5916c8"
+  ],
+  "data/form1_20.bvg": [
+    6443290,
+    "eb751138ee2edc9acb351c74fe47c52c7b05994ab4bb93bd1c165b79c39d607c"
+  ],
+  "data/form1_21.bvg": [
+    6449224,
+    "2545efca72dbae1bbb97ae015e361ff69203b254bcbc43badbccb860ac960e73"
+  ],
+  "data/form1_22.bvg": [
+    6451420,
+    "2b31f231636cf28bec3d5ccb6cddbbc7a6220acb99a740bc9329de9afdafc34c"
+  ],
+  "data/form3_1.bvg": [
+    7080916,
+    "435a6d8bc612ec2d25ad75d7eab7fe0449ea6da4529f7482d3d8a278f6067d01"
+  ],
+  "data/form3_2.bvg": [
+    7082140,
+    "55aa43d11d51159e1509005cb5cd3fb32bd70eb1c50780f543416578fea3a805"
+  ],
+  "data/form3_20.bvg": [
+    6642508,
+    "0648292901e0eb9898c49108050d33d4de47e31a2fdad16e1396af3ca62f5381"
+  ],
+  "data/form3_21.bvg": [
+    6636268,
+    "ce2fcd913674558d859426a382b2461c0ed5c8bc65414b50be22a9c6063a9f6e"
+  ],
+  "data/form3_22.bvg": [
+    6605482,
+    "04aa5af18d0114663b876af8c95215b51813f9382f77d7c068ee4a8e81f961d4"
+  ],
+  "data/form5_20.bvg": [
+    6277924,
+    "d683c74a87a991c807e87178643ed147797703681c103e237fb9636983789176"
+  ],
+  "data/form10_1.bvg": [
+    7277640,
+    "714ec59a048cb72a2fe6b76fea29cf3f1be128bb4faf44985d9f4741c4a02df5"
+  ],
+  "data/form10_2.bvg": [
+    6629128,
+    "b0807c4991b47550807859cbbf1c517023bd83195b7cd419ece3f07f2838a53f"
+  ],
+  "data/form11_1.bvg": [
+    7591320,
+    "d3ca19921cfddb9220f3d1e67763e5d1ada213afe264cda5c2cd1850788d6aae"
+  ],
+  "data/form11_2.bvg": [
+    7639044,
+    "67dc88766963a6b5c92261555f40e11eaeae70dbe7b0105c1ce953966abdc7e2"
+  ],
+  "data/form11_3.bvg": [
+    7136128,
+    "dbe392c2251e12a99288eae5c0077dbeb17afab35f114df902690e189171cfcb"
+  ],
+  "data/form11_4.bvg": [
+    7120984,
+    "17752ac5911cf97d49c49e8e2116e2af2c07faf00f298f2d73904f46cf996201"
+  ],
+  "data/form11_20.bvg": [
+    7683426,
+    "0c146789cef052899cbd34b1488124ea188eaa4d0b32e1cee634edcb007b0dd4"
+  ],
+  "data/form11_21.bvg": [
+    7591320,
+    "6b38bd74b54f79fd242848a9dd5bf1357b0c820292c7c78412ee39b789c8f919"
+  ],
+  "data/form11_22.bvg": [
+    7639044,
+    "701f8dd906eda8f93aa672c1de6d2331bb11252c3c52bc03c5fba98bb20eaebb"
+  ],
+  "data/form11_23.bvg": [
+    7136128,
+    "c2bef2bed58d23d752bf378899be3575e91c16f0853f9fc77ef19f1fe137b155"
+  ],
+  "data/form11_24.bvg": [
+    7120984,
+    "f60e0b827c393f185d5c93c0449daad40c92260dd9d14f177fa42439be815b31"
+  ],
+  "data/form12_1.bvg": [
+    7436950,
+    "d81a1ac714f23d055c77c996bb250a94af11db6c424eb3b17011b3b757e242d8"
+  ],
+  "data/form12_2.bvg": [
+    7434796,
+    "fc559b8276d5e6b65d21cb4372846a8d4c60dfa1468d5c057c82a36b163bce5b"
+  ],
+  "data/form12_20.bvg": [
+    7359562,
+    "875cb17f89722849b8e2337f749562603db861f5008243897ebf66ce4c7f7771"
+  ],
+  "data/form12_21.bvg": [
+    7373122,
+    "f7600a7ee7b6c217da1ce37b3789123fa362681885051dd445058f2e905461e6"
+  ],
+  "data/form12_22.bvg": [
+    7371418,
+    "e8e9a4882227ea1bf19cba7cafe63a7cf72fc2a4433b4944cbba615cc8622c60"
+  ],
+  "data/form13_20.bvg": [
+    7115650,
+    "ce8d2425d15aaba37cb2d44ab2d77371df38d8946bdb82fed8714b70a581d7cd"
+  ],
+  "data/form13_30.bvg": [
+    7039438,
+    "8773ff299a65a3f5a31a02c2947cda0d0bf6771aa8eb14fc3a5ab404df3b66ed"
+  ],
+  "pieces/native208.mot": [
+    775772652,
+    "af5ac4325251cba3a7c5a4fc598e388af0c157a65a5737afb2578d42c4b5a22b"
+  ],
+  "pieces/piece_dub.nau": [
+    64610512,
+    "dae8e2e4443def2339e3849eb8ee709c0f0bd7575b7c06769c14488777332406"
+  ],
+  "pieces/pursuit.bmv": [
+    101806036,
+    "bb44b1d4a727556bc0cbde4faaf5609becc5745c5f232a3c5c9bdff2d9a24623"
+  ],
+  "pieces/cards219.bin": [
+    44711912,
+    "e48c5e5b9b5549f1779619baac954c07a0e1bc22f04604329cd01dfdf2ef1cbd"
+  ],
+  "pieces/carddub219.nau": [
+    85016830,
+    "e61a0953d2028aa1b9a5da1d5259dd8d9c425209c7ef7a8076806adf530f4cd1"
+  ],
+  "data/front196.pal": [
+    55574528,
+    "74c823c380936191c3e05bf6c481dc7bc691115826f67fdcba7fb9d87a8967f7"
+  ],
+  "data/trial197.pal": [
+    20971520,
+    "d11a489430c8d5f647f21731a847b7c39e57b22df6ae1902b901b127de5e0e01"
+  ],
+  "data/motion197.pal": [
+    228525887,
+    "74faf200c0d74dfa7d3dfb858cabd7e82c8a14fe603eac363808207375da6692"
+  ],
+  "data/select198.pal": [
+    20971520,
+    "fc65bb954445ab61e208af97e81467002f7c37e6e3a82ddb236a848a391aba28"
+  ],
+  "data/stage198.pal": [
+    182441172,
+    "f0abacbf1cec99441846d70f5a9d69d801745605ac47af5dfa925aecfa3ac7cf"
+  ],
+  "data/selvoice198.nau": [
+    884562,
+    "b035d45c861e3cfef83900c944fd5f5751ade5304118d213530313942ec8be81"
+  ],
+  "data/picker199.pal": [
+    2097152,
+    "2b294dc55f1a02222cf303a5a736ccec92aab249fcdc5a89e62413f1b77cfd9a"
+  ],
+  "data/versus200.pal": [
+    2097152,
+    "3821fc1b7ec16e6a51e959b44468cf81f0992eee0846d2e4c3700add5e4f33b3"
+  ],
+  "data/cutin.pal": [
+    20971520,
+    "5d648213c9a9d1bf7476fc4c43664b0a8367b761631a327a4dbe4be8ed1518d2"
+  ],
+  "data/rounds.bmv": [
+    2896248,
+    "df8ccce8a242c9a061b17224b17fa7d98f50788e59677e12c607a326edb8d5a6"
+  ],
+  "data/scene_pan.nau": [
+    5557652,
+    "1c98146c0ed1511337e14d0bdf9ea5950fbf3c176a4fdde10f5877ab0708d7eb"
+  ],
+  "data/fatigue.nau": [
+    505966,
+    "16b72fe6b97d4a422b543ef8a3e4dbdcf9504f61a440aca271d7d663efd11aff"
+  ],
+  "data/ki219.nau": [
+    4484206,
+    "c586ee4d1921dde8fb7297932a5bf69ca5238db20aa8749e03a81134fa7f0407"
+  ],
+  "data/crush219.amv": [
+    15260812,
+    "18ea4c0acb27b93c54d9d1aa8890a1f63f7fb71fb41678965f4c82bf29dbae52"
+  ],
+  "data/ki206.amv": [
+    517244660,
+    "6ee48dd1d6e1bebf6bcad65575071002de80e7b8ec393c658b5494b89e67e178"
+  ],
+  "data/ki_throw.bmv": [
+    7216296,
+    "f8993450f0197991252671b0c272309a3e4b095e3a95500f8e68cccd7e3d11fc"
+  ],
+  "data/taunt207.bmv": [
+    54242500,
+    "8bfd093073866492bedb55ffeff166ed0eadb1b0508daed9f9eec6300a126659"
+  ]
+}

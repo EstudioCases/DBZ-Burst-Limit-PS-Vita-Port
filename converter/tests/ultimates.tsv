@@ -1,0 +1,91 @@
+actor	row	propernoun	slot	alternate	bcm_offset	bcm_flags	bsk	bank	amm	motion	frames	cap	camera_joints	bars	list_va	SP	UK	DU	FR	IT
+GOK	0	85	1	0	0x1514	0x2208	1360	2	12	87	110	0		3	0x826df5c8	Super Kamehameha	Super Kamehameha	Super Kamehame-Ha	Super Kamehameha	Super Kamehameha
+GOK	0	85	1	1	0x1514	0x2208	1872	2	12	87	110	0		3	0x826df5c8	Super Kamehameha	Super Kamehameha	Super Kamehame-Ha	Super Kamehameha	Super Kamehameha
+GOK	1	84	0	0	0x14d4	0x108	1300	2	12	86	170	0		5	0x826df5c8	Bomba de Energía	Spirit Bomb	Genkidama	Genkidama	Sfera Genkidama
+GOK	1	84	0	1	0x14d4	0x108	1812	2	12	86	170	0		5	0x826df5c8	Bomba de Energía	Spirit Bomb	Genkidama	Genkidama	Sfera Genkidama
+GOK	2	86	2	0	0x1554	0x2408	1420	2	12	87	110	0		4	0x826df5c8	Súper Kamehameha Trans. Instantánea	Instant Transmission Super Kamehameha	Telep.-Super- Kamehame-Ha	S. Kamehameha instantané	S. Kamehameha Tr. Istantanea
+GOK	2	86	2	1	0x1554	0x2408	1932	2	12	87	110	0		4	0x826df5c8	Súper Kamehameha Trans. Instantánea	Instant Transmission Super Kamehameha	Telep.-Super- Kamehame-Ha	S. Kamehameha instantané	S. Kamehameha Tr. Istantanea
+VGT	0	88	1	0	0x620	0x208	1360	2	12	74	180	0		3	0x826df5f0	Destello Final	Final Flash	Finalflash	Final Flash	Lampo finale
+VGT	0	88	1	1	0x620	0x208	1872	2	12	75	180	0		3	0x826df5f0	Destello Final	Final Flash	Finalflash	Final Flash	Lampo finale
+VGT	1	110	0	0	0x660	0x108	1300	2	12	76	100	0		5	0x826df5f0	Súper Ataque Big Bang	Super Big Bang Attack	Super-Urknall- Attacke	Super Big bang	Super Attacco Big Bang
+VGT	1	110	0	1	0x660	0x108	1812	2	12	78	100	0		5	0x826df5f0	Súper Ataque Big Bang	Super Big Bang Attack	Super-Urknall- Attacke	Super Big bang	Super Attacco Big Bang
+PIC	0	114	0	0	0x40c	0x108	1300	2	12	77	150	0		3	0x826df61c	Cañón de Haz Especial	Special Beam Cannon	Höllenspirale	Makankosappo	Cannone dell'anima speciale
+PIC	0	114	0	1	0x40c	0x108	1812	2	12	79	150	0		3	0x826df61c	Cañón de Haz Especial	Special Beam Cannon	Höllenspirale	Makankosappo	Cannone dell'anima speciale
+PIC	1	115	1	0	0x48c	0x208	1360	2	12	85	335	0		5	0x826df61c	Granada Infernal	Hellzone Grenade	Höllengranate	Grenade Infernale	Granata infernale
+PIC	1	115	1	1	0x48c	0x208	1872	2	12	87	335	0		5	0x826df61c	Granada Infernal	Hellzone Grenade	Höllengranate	Grenade Infernale	Granata infernale
+TRX	0	91	1	0	0x454	0x210	1360	2	12	86	170	0		4	0x826df60c	Corte Ardiente	Burning Slash	Brandhieb	Coup brûlant	Squarcio bruciante
+TRX	0	91	1	1	0x454	0x210	1872	2	12	89	170	0		4	0x826df60c	Corte Ardiente	Burning Slash	Brandhieb	Coup brûlant	Squarcio bruciante
+TRX	1	113	2	0	0x494	0x2408	1420	2	12	92	124	0		3	0x826df60c	Cañón Superrompedor	Super Buster Cannon	Super-Buster- Kanone	Super canon mortel	Super Cannone Distruttore
+TRX	1	113	2	1	0x494	0x2408	1932	2	12	94	124	0		3	0x826df60c	Cañón Superrompedor	Super Buster Cannon	Super-Buster- Kanone	Super canon mortel	Super Cannone Distruttore
+TRX	2	90	0	0	0x414	0x110	1300	2	12	80	80	0		5	0x826df60c	Ataque Cúpula de Calor	Heat Dome Attack	Hitzekuppel	Dôme de chaleur	Attacco a Cupola Infuocato
+TRX	2	90	0	1	0x414	0x110	1812	2	12	83	80	0		5	0x826df60c	Ataque Cúpula de Calor	Heat Dome Attack	Hitzekuppel	Dôme de chaleur	Attacco a Cupola Infuocato
+18G	0	120	0	0	0x580	0x108	1300	2	12	85	135	0		4	0x826df694	Campo de Energía Preciso	Pinpoint Energy Field	Genaues Energiefeld	Champ d'énergie	Campo di accumulo energia
+18G	0	120	0	1	0x580	0x108	1812	2	12	87	135	0		4	0x826df694	Campo de Energía Preciso	Pinpoint Energy Field	Genaues Energiefeld	Champ d'énergie	Campo di accumulo energia
+18G	1	106	1	0	0x5c0	0x210	1360	2	12	79	110	0		5	0x826df694	Danza Aceleración	Accel Dance	Accel-Tanz	Danse Accel	Danza accelerata
+18G	1	106	1	1	0x5c0	0x210	1872	2	12	82	110	0		5	0x826df694	Danza Aceleración	Accel Dance	Accel-Tanz	Danse Accel	Danza accelerata
+KLL	0	111	0	0	0x10c4	0x108	1300	2	12	71	260	0		3	0x826df5fc	Cadena Disco Destructor	Chain Destructo-Disc	Ketten- Destructo-Disc	Kienzan enchaîné	Kienzan a catena
+KLL	0	111	0	1	0x10c4	0x108	1812	2	12	72	240	0		3	0x826df5fc	Cadena Disco Destructor	Chain Destructo-Disc	Ketten- Destructo-Disc	Kienzan enchaîné	Kienzan a catena
+KLL	1	89	1	0	0x1104	0x208	1360	2	12	73	160	0		4	0x826df5fc	Kamehameha de Dispersión	Scatter Kamehameha	Streu- Kamehame-Ha	Kamehameha ondulant	Kamehameha Devastante
+KLL	1	89	1	1	0x1104	0x208	1872	2	12	75	160	0		4	0x826df5fc	Kamehameha de Dispersión	Scatter Kamehameha	Streu- Kamehame-Ha	Kamehameha ondulant	Kamehameha Devastante
+KLL	2	112	2	0	0x1188	0x408	1420	2	12	77	100	0		5	0x826df5fc	Superdisco Destructor	Super Destructo-Disc	Super- Destructo-Disc	Super Kienzan	Super Kienzan
+KLL	2	112	2	1	0x1188	0x408	1932	2	12	79	100	0		5	0x826df5fc	Superdisco Destructor	Super Destructo-Disc	Super- Destructo-Disc	Super Kienzan	Super Kienzan
+16G	0	104	1	0	0xe98	0x2208	1360	2	12	83	280	0		3	0x826df67c	Rayo Infernal	Hell's Beam	Höllenstrahl	Rayon infernal	Raggio Infernale
+16G	0	104	1	1	0xe98	0x2208	1872	2	12	85	280	0		3	0x826df67c	Rayo Infernal	Hell's Beam	Höllenstrahl	Rayon infernal	Raggio Infernale
+16G	1	103	0	0	0xe58	0x110	1300	2	12	77	60	0		5	0x826df67c	Destello Infernal	Hell's Flash	Höllenblitz	Flammes de l'enfer	Lampo Infernale
+16G	1	103	0	1	0xe58	0x110	1812	2	12	80	60	0		5	0x826df67c	Destello Infernal	Hell's Flash	Höllenblitz	Flammes de l'enfer	Lampo Infernale
+17G	0	120	0	0	0x580	0x108	1300	2	12	75	170	0		3	0x826df688	Campo de Energía Preciso	Pinpoint Energy Field	Genaues Energiefeld	Champ d'énergie	Campo di accumulo energia
+17G	0	120	0	1	0x580	0x108	1812	2	12	77	170	0		3	0x826df688	Campo de Energía Preciso	Pinpoint Energy Field	Genaues Energiefeld	Champ d'énergie	Campo di accumulo energia
+17G	1	105	1	0	0x5c0	0x208	1360	2	12	80	224	0		5	0x826df688	Disparo Aceleración	Accel Shot	Accel-Schuss	Tir Accel	Colpo accelerato
+17G	1	105	1	1	0x5c0	0x208	1872	2	12	82	224	0		5	0x826df688	Disparo Aceleración	Accel Shot	Accel-Schuss	Tir Accel	Colpo accelerato
+BDK	0	108	1	0	0xea0	0x210	1360	2	12	64	142	0		5	0x826df6c4	Espíritu Saiyan	Saiyan Spirit	Saiyajingeist	Esprit saiyen	Spirito Saiyan
+BDK	0	108	1	1	0xea0	0x210	1872	2	12	70	142	0		5	0x826df6c4	Espíritu Saiyan	Saiyan Spirit	Saiyajingeist	Esprit saiyen	Spirito Saiyan
+BDK	1	118	0	0	0xe60	0x108	1300	2	12	76	180	0		4	0x826df6c4	Jabalina Último Disturbio	Last Riot Javelin	Letzter Tumultspeer	Javelot de la colère ultime	Ultimo Giavellotto
+BDK	1	118	0	1	0xe60	0x108	1812	2	12	78	180	0		4	0x826df6c4	Jabalina Último Disturbio	Last Riot Javelin	Letzter Tumultspeer	Javelot de la colère ultime	Ultimo Giavellotto
+BRL	0	124	0	0	0x690	0x110	1300	2	11	70	255	0		5	0x826df6b8	Golpe Gigante	Gigantic Slam	Riesenschlag	Collision extrême	Colpo violento gigante
+BRL	0	124	0	1	0x690	0x110	1812	2	11	70	255	0		5	0x826df6b8	Golpe Gigante	Gigantic Slam	Riesenschlag	Collision extrême	Colpo violento gigante
+BRL	1	107	1	0	0x6d0	0x208	1360	2	11	66	194	0		4	0x826df6b8	Meteoro Gigante	Gigantic Meteor	Riesenmeteor	Météore géant	Meteora gigante
+BRL	1	107	1	1	0x6d0	0x208	1872	2	11	67	194	0		4	0x826df6b8	Meteoro Gigante	Gigantic Meteor	Riesenmeteor	Météore géant	Meteora gigante
+CEL	0	121	0	0	0x9c8	0x110	1300	2	12	106	70	0		5	0x826df6a0	Drenaje de Energía	Energy Drain	Energieentzug	Drain d'énergie	Succhiaenergia
+CEL	0	121	0	1	0x9c8	0x110	1812	2	12	112	70	0		5	0x826df6a0	Drenaje de Energía	Energy Drain	Energieentzug	Drain d'énergie	Succhiaenergia
+CEL	1	85	1	0	0xa48	0x2208	1360	2	12	104	100	0		4	0x826df6a0	Super Kamehameha	Super Kamehameha	Super Kamehame-Ha	Super Kamehameha	Super Kamehameha
+CEL	1	85	1	1	0xa48	0x2208	1872	2	12	105	100	0		4	0x826df6a0	Super Kamehameha	Super Kamehameha	Super Kamehame-Ha	Super Kamehameha	Super Kamehameha
+FRZ	0	102	1	0	0x824	0x2208	1360	2	12	124	130	0		4	0x826df670	Cañón Mortal	Death Cannon	Todeskanone	Canon fatal	Cannone letale
+FRZ	0	102	1	1	0x824	0x2208	1862	2	12	126	130	0		4	0x826df670	Cañón Mortal	Death Cannon	Todeskanone	Canon fatal	Cannone letale
+FRZ	1	101	0	0	0x7e4	0x108	1300	2	12	122	190	0		5	0x826df670	Bola Mortal	Death Ball	Todesball	Boule de la Mort	Sfera letale
+FRZ	1	101	0	1	0x7e4	0x108	1812	2	12	123	190	0		5	0x826df670	Bola Mortal	Death Ball	Todesball	Boule de la Mort	Sfera letale
+GHM	0	87	1	0	0x654	0x208	1360	2	12	87	100	0		4	0x826df5e4	Súper Masenko	Super Masenko	Super-Masenko	Super Masenko	Super Masenko
+GHM	0	87	1	1	0x654	0x208	1872	2	12	89	100	0		4	0x826df5e4	Súper Masenko	Super Masenko	Super-Masenko	Super Masenko	Super Masenko
+GHM	1	85	0	0	0x614	0x2108	1300	2	12	85	100	0		5	0x826df5e4	Super Kamehameha	Super Kamehameha	Super Kamehame-Ha	Super Kamehameha	Super Kamehameha
+GHM	1	85	0	1	0x614	0x2108	1812	2	12	86	100	0		5	0x826df5e4	Super Kamehameha	Super Kamehameha	Super Kamehame-Ha	Super Kamehameha	Super Kamehameha
+GHS	0	125	1	0	0x64c	0x208	1360	2	12	59	100	0		4	0x826df5d8	Masenko Definitivo	Ultimate Masenko	Ultimativ- Masenko	Masenko ultime	Masenko Supremo
+GHS	0	125	1	1	0x64c	0x208	1872	2	12	61	100	0		4	0x826df5d8	Masenko Definitivo	Ultimate Masenko	Ultimativ- Masenko	Masenko ultime	Masenko Supremo
+GHS	1	109	0	0	0x60c	0x110	1300	2	12	57	120	0		5	0x826df5d8	Potencial Oculto	Hidden Potential	Verborgenes Potenzial	Pouvoir caché	Potenziale nascosto
+GHS	1	109	0	1	0x60c	0x110	1812	2	12	57	120	0		5	0x826df5d8	Potencial Oculto	Hidden Potential	Verborgenes Potenzial	Pouvoir caché	Potenziale nascosto
+GNY	0	98	0	0	0x11d0	0x108	1300	2	12	83	105	0		5	0x826df658	Cambio de Cuerpo	Body Change	Körpertausch	Echange des Corps	Scambio di corpi
+GNY	0	98	0	1	0x11d0	0x108	1812	2	12	85	105	0		5	0x826df658	Cambio de Cuerpo	Body Change	Körpertausch	Echange des Corps	Scambio di corpi
+GNY	1	99	1	0	0x1210	0x208	1360	2	12	78	120	0		3	0x826df658	Triple Cañón Lácteo	Triple Milky Cannon	Dreifache Milchkanone	Triple attaque laiteuse	Triplo Cannone Latteo
+GNY	1	99	1	1	0x1210	0x208	1872	2	12	80	120	0		3	0x826df658	Triple Cañón Lácteo	Triple Milky Cannon	Dreifache Milchkanone	Triple attaque laiteuse	Triplo Cannone Latteo
+NAP	0	97	1	0	0x10e0	0x2208	1360	2	12	71	155	0		3	0x826df64c	Cañón Rompedor	Break Cannon	Bruchkanone	Canon destructeur	Cannone Spaccatutto
+NAP	0	97	1	1	0x10e0	0x2208	1872	2	12	73	155	0		3	0x826df64c	Cañón Rompedor	Break Cannon	Bruchkanone	Canon destructeur	Cannone Spaccatutto
+NAP	1	117	0	0	0x10a0	0x110	1300	2	12	76	120	0		5	0x826df64c	Tormenta Gigante	Giant Storm	Riesensturm	Tempête géante	Tempesta gigante
+NAP	1	117	0	1	0x10a0	0x110	1812	2	12	79	120	0		5	0x826df64c	Tormenta Gigante	Giant Storm	Riesensturm	Tempête géante	Tempesta gigante
+RAD	0	95	0	0	0xfa8	0x108	1300	2	12	69	124	0		3	0x826df640	Viernes Resplandeciente	Shining Friday	Strahlender Freitag	Vendredi étincelant	Venerdì Lucente
+RAD	0	95	0	1	0xfa8	0x108	1812	2	12	71	124	0		3	0x826df640	Viernes Resplandeciente	Shining Friday	Strahlender Freitag	Vendredi étincelant	Venerdì Lucente
+RAD	1	96	1	0	0xfe8	0x208	1360	2	12	64	105	0		4	0x826df640	Choque del Sábado	Saturday Crash	Samstagsknall	Ecrasement saturnien	Schianto del Sabato
+RAD	1	96	1	1	0xfe8	0x208	1872	2	12	66	105	0		4	0x826df640	Choque del Sábado	Saturday Crash	Samstagsknall	Ecrasement saturnien	Schianto del Sabato
+RCM	0	119	1	0	0x1208	0x2208	1360	2	12	76	146	0		3	0x826df664	Recoome Ultra Pistola Borradora	Recoome Ultra Eraser Gun	Rikuum-Ultra- Schredderblitz	Recoom Ultra Eraser Gun	Ultra Elimin. di Rekoom
+RCM	0	119	1	1	0x1208	0x2208	1872	2	12	78	146	0		3	0x826df664	Recoome Ultra Pistola Borradora	Recoome Ultra Eraser Gun	Rikuum-Ultra- Schredderblitz	Recoom Ultra Eraser Gun	Ultra Elimin. di Rekoom
+RCM	1	100	0	0	0x11c8	0x108	1300	2	12	81	324	0		5	0x826df664	Bombardero Recoome	Recoome Bomber	Rikuum-Bomber	Recoom Bomber	Bombardiere di Rekoom
+RCM	1	100	0	1	0x11c8	0x108	1812	2	12	81	324	0		5	0x826df664	Bombardero Recoome	Recoome Bomber	Rikuum-Bomber	Recoom Bomber	Bombardiere di Rekoom
+SBM	0	123	1	0	0x101c	0x210	1360	2	12	72	105	0		5	0x826df6ac	Auto destrucción	Self-Destruct	Selbstzer- störung	Auto-destruction	Autodistruzione
+SBM	0	123	1	1	0x101c	0x210	1872	2	12	73	105	0		5	0x826df6ac	Auto destrucción	Self-Destruct	Selbstzer- störung	Auto-destruction	Autodistruzione
+SBM	1	122	0	0	0xfdc	0x108	1300	2	12	82	240	0		3	0x826df6ac	Ácido Triple	Triple Acid	Dreifache Säure	Triple acide	Triplo acido
+SBM	1	122	0	1	0xfdc	0x108	1812	2	12	82	240	0		3	0x826df6ac	Ácido Triple	Triple Acid	Dreifache Säure	Triple acide	Triplo acido
+TSH	0	116	1	0	0xf38	0x208	1360	2	12	77	140	0		3	0x826df628	Neo Rayo Dodon	Neo Dodon Ray	Neo-Dodonpa	Néo-Dodompa	Nuovo Dodonpa
+TSH	0	116	1	1	0xf38	0x208	1872	2	12	79	140	0		3	0x826df628	Neo Rayo Dodon	Neo Dodon Ray	Neo-Dodonpa	Néo-Dodompa	Nuovo Dodonpa
+TSH	1	92	0	0	0xe70	0x108	1300	2	12	72	110	0		5	0x826df628	Neo Tri Rayo	Neo Tri-Beam	Dreifacher Neostrahl	Shin Kikoho	Nuovo Triraggio
+TSH	1	92	0	1	0xe70	0x108	1812	2	12	74	110	0		5	0x826df628	Neo Tri Rayo	Neo Tri-Beam	Dreifacher Neostrahl	Shin Kikoho	Nuovo Triraggio
+YMC	0	94	1	0	0xc54	0x210	1360	2	12	100	170	0		3	0x826df634	Puño Colmillo de Lobo: Garra Torbellino	Wolf Fang Fist: Whirlwind Claw	Wolfz.-Faust: Wirbelst.-Kl.	Technique du loup	Artiglio del Lupo: Turbine
+YMC	0	94	1	1	0xc54	0x210	1872	2	12	100	170	0		3	0x826df634	Puño Colmillo de Lobo: Garra Torbellino	Wolf Fang Fist: Whirlwind Claw	Wolfz.-Faust: Wirbelst.-Kl.	Technique du loup	Artiglio del Lupo: Turbine
+YMC	1	93	0	0	0xb8c	0x108	1300	2	12	101	188	0		5	0x826df634	Bola de Energía	Spirit Ball	Geisterball	Boule genki	Sfera dell'Anima
+YMC	1	93	0	1	0xb8c	0x108	1812	2	12	101	188	0		5	0x826df634	Bola de Energía	Spirit Ball	Geisterball	Boule genki	Sfera dell'Anima

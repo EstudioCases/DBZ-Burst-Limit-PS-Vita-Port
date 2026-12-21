@@ -1,0 +1,63 @@
+# Cómo compilar el generador de Windows
+
+Para **jugar** basta con el [EXE de la versión](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/tag/v2.24) y tu copia PAL. Este documento solo es necesario para modificar o auditar el conversor.
+
+## Qué se compila
+
+Este repositorio contiene el lanzador de Windows, la lectura de la copia PAL, la conversión de datos, los ayudantes x64 y el empaquetado para Vita. El motor ARM de Arena 224 es un módulo precompilado de esta versión. Se puede recuperar del EXE publicado sin instalarlo. El procedimiento no recompila ese módulo y no usa ningún SDK de consola.
+
+## Entorno
+
+- Windows x64, Python 3.11 o posterior para preparar la distribución y .NET Framework 4.8.
+- Visual Studio 2022 o Build Tools con las herramientas C++ para escritorio x64 y el SDK de Windows.
+- Los paquetes fijados en [windows/sources.json](windows/sources.json). Al construir el EXE se descargan a una caché local y se comprueba cada huella.
+
+Abre una consola **x64 Native Tools Command Prompt for VS 2022** en la raíz del proyecto. Deja el EXE de la versión en la raíz o ajusta la ruta al archivo.
+
+```bat
+start "" /wait BurstLimitVita-2.24-win64.exe --extract-core arena224.arm
+certutil -hashfile arena224.arm SHA256
+python -B build.py --work dist\arena224 --core arena224.arm
+```
+
+La huella SHA-256 esperada del módulo es `35312d92b2587eaae1488cc175e785b33dd3f82bbe224edbeefb46d42d368e83`. Elige una carpeta de trabajo nueva. La salida estará en `dist\arena224\BurstLimitVita-2.24-win64.exe`. Las marcas de tiempo de los compiladores y la versión local del compilador pueden cambiar el SHA-256 del lanzador.
+
+## Flujo y comprobaciones
+
+1. [Operation.cs](windows/Operation.cs) verifica y extrae el entorno en un directorio de trabajo aislado. Sin parámetros, [MainWindow.cs](windows/MainWindow.cs) abre la interfaz en español o inglés.
+2. [pal_input.py](converter/pal_input.py) valida tamaños y huellas. Solo copia nueve archivos de datos al directorio de trabajo. El lector de ISO se limita a volúmenes legibles con [estructura XDVDFS](https://xboxdevwiki.net/XDVDFS). Ignora los nombres ajenos al [manifiesto](converter/index/pal.json).
+3. [video_runtime.py](converter/video_runtime.py) valida el ZIP de vídeo y sus dos binarios. Para trabajar sin red coloca `ffmpeg-9.1-essentials_build.zip` al lado del EXE. Consulta [TERCEROS.md](TERCEROS.md).
+4. [steps.py](converter/steps.py) y [scheduler.py](converter/scheduler.py) ordenan las conversiones por dependencias y ajustan la concurrencia a la memoria disponible.
+5. [check_banks.py](converter/tools/check_banks.py) comprueba las estructuras que espera el motor. [package_vita.py](converter/package_vita.py) escribe el VPK y la carpeta de la tarjeta y crea un manifiesto de integridad. La carpeta final solo aparece al completar la conversión.
+
+Pruebas con datos sintéticos, sin archivos PAL ni conexión de red, desde la raíz del repositorio.
+
+```bat
+python -B -m unittest discover -s checks -v
+```
+
+Ejemplos de consola para una copia propia. Esta aplicación gráfica usa `start /wait` en cmd para que el proceso que la invoca espere hasta el final.
+
+```bat
+start "" /wait BurstLimitVita-2.24-win64.exe --check "D:\Mi copia PAL"
+start "" /wait BurstLimitVita-2.24-win64.exe --build "D:\Mi copia PAL" "D:\Vita"
+start "" /wait BurstLimitVita-2.24-win64.exe --build "D:\Juego PAL.iso" "D:\Vita" --offline
+start "" /wait BurstLimitVita-2.24-win64.exe --verify "D:\Vita\BurstLimitVita"
+```
+
+El registro se guarda en el directorio de destino durante una conversión. Para comprobaciones independientes se usa la carpeta temporal del sistema. La opción `--keep-work` mantiene también el directorio de trabajo, que puede ocupar decenas de GiB y contener datos de tu copia. No lo compartas.
+
+| Salida | Significado |
+| --- | --- |
+| 0 | Operación completada |
+| 2 | Parámetros incorrectos |
+| 3 | Copia incompatible, ruta o espacio |
+| 4 | Descarga o comprobación de FFmpeg |
+| 5 | Error de lectura o escritura |
+| 6 | Conversión o verificación fallida |
+| 7 u 8 | Fallo del lanzador |
+| 130 | Cancelación |
+
+## Building in English
+
+The released EXE runs without a console SDK. To rebuild the Windows program, open the x64 Visual Studio developer prompt, extract the compiled ARM module from the release using `--extract-core`, check its hash above and run `python -B build.py --work dist\arena224 --core arena224.arm`. Python 3.11+, .NET Framework 4.8 and the MSVC x64 desktop toolchain are needed for this developer build. The supplied ARM module is not rebuilt. Use a fresh output directory and keep game data outside the repository.

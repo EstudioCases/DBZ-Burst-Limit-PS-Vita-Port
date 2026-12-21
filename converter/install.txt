@@ -1,0 +1,48 @@
+DRAGON BALL Z: BURST LIMIT   /   PS VITA   /   ARENA 224
+EstudioCases   ·   Edición PAL de Xbox 360   ·   BLVIT0224
+
+ESPAÑOL
+
+1. Conserva una copia de tus partidas. Si tienes otra versión de Arena, guarda
+   también su carpeta de datos antes de cambiarla. Usa los datos y el VPK de
+   esta misma conversión. Los archivos .sav, .tro0 y .tro1 no se incluyen.
+2. En la Vita, abre VitaShell y elige como dispositivo USB la unidad que
+   corresponde a ux0:. Pulsa SELECT. Asegúrate de tener 14 GiB libres.
+3. Copia el CONTENIDO de la carpeta ux0 a la raíz de la unidad. Las rutas
+   finales deben ser ux0:VPK/Arena224.vpk, ux0:data/BL216/data/ y
+   ux0:data/BL216/pieces/. Evita crear una segunda carpeta ux0.
+4. Espera al final de la transferencia, expulsa la unidad desde Windows y
+   cierra el USB en VitaShell. Abre ux0:VPK/Arena224.vpk e instálalo.
+5. Inicia Burst Limit desde LiveArea. No se requieren el PC ni el SDK para
+   jugar. Mantén los datos en su ubicación después de instalar el VPK.
+
+El multijugador es Ad Hoc local entre dos consolas con la misma versión.
+Para ver los trofeos locales, pulsa dos veces Triángulo en el mapa de Crónicas Z.
+Dos objetivos necesitan otra Vita. No hay sincronización con PSN.
+Si faltan datos o el juego no arranca, comprueba los 193 archivos externos
+y el VPK con la opción de verificación del generador en el PC.
+Usa tu copia legítima. No compartas la carpeta generada ni sus archivos.
+
+ENGLISH
+
+1. Back up your saves. If you have an older Arena build, back up its data
+   folder too. Use the VPK and data from this same conversion together.
+   This folder contains no .sav, .tro0 or .tro1 files.
+2. In VitaShell, select the USB device corresponding to ux0: and press
+   SELECT. Make sure you have 14 GiB of free space.
+3. Copy the CONTENTS of the ux0 folder to the root of that drive. Check for
+   ux0:VPK/Arena224.vpk, ux0:data/BL216/data/ and ux0:data/BL216/pieces/.
+   Avoid creating a second ux0 directory.
+4. Wait for the transfer to finish. Eject the drive in Windows and close
+   USB mode in VitaShell. Open ux0:VPK/Arena224.vpk and install it.
+5. Launch Burst Limit from LiveArea. Keep the data in place after installing
+   the VPK. You do not need a computer or an SDK to play.
+
+Multiplayer is local Ad Hoc between two consoles running the same version.
+Press Triangle twice at the Z Chronicles map to see local trophies.
+Two require a second Vita. There is no PSN integration.
+If the game fails to start, use the PC tool's verification
+option to check the VPK and all 193 external files.
+Use your own legitimate copy. Keep the generated files for personal use.
+
+https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port
