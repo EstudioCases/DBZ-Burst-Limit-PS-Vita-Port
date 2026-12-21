@@ -127,7 +127,7 @@ namespace Arena224
             inspect = Make(40,497,195,40,"verify", async (s,e) => await Verify());
             info = Make(244,497,93,40,"help",(s,e) => HelpDialog());
             openLog = Make(346,497,122,40,"log",(s,e) => Open(logfile));
-            locale = Make(716,27,68,33,"language",(s,e) => { spanish = !spanish; UpdateText(); });
+            locale = Make(762,10,50,27,"language",(s,e) => { spanish = !spanish; UpdateText(); });
             locale.BackColor = Artwork.Ink; locale.BaseFill = Color.FromArgb(38,60,88);
             locale.ForeColor = Color.White; locale.Border = Color.FromArgb(94,117,148);
             AcceptButton = launch;
@@ -356,10 +356,10 @@ namespace Arena224
             Artwork.Banner(g,824,144);
             g.Restore(state);
             g.SmoothingMode = SmoothingMode.AntiAlias;
-            Write(g,"DRAGON BALL Z",40,18,450,24,15,Artwork.Golden,true);
-            Write(g,"BURST LIMIT",37,33,468,68,49,Color.White,true,false,"Segoe UI Black");
+            Write(g,"DRAGON BALL Z",34,17,332,24,15,Artwork.Golden,true);
+            Write(g,"BURST LIMIT",31,32,356,68,49,Color.White,true,false,"Segoe UI Black");
             Write(g,T("Conversor PAL de Xbox 360 para PS Vita","Xbox 360 PAL converter for PS Vita"),
-                  41,96,431,26,17,Color.FromArgb(202,218,237));
+                  35,96,337,26,16,Color.FromArgb(202,218,237));
             Write(g,"01",40,164,34,27,15,Color.FromArgb(178,88,0),true);
             Write(g,T("Copia del juego","Game source"),72,163,384,29,18,Artwork.Ink,true);
             Write(g,T("Admite carpeta, ISO o default.xex","Folder, ISO or default.xex"),411,165,373,26,14,Artwork.Muted,false,true);

@@ -25,65 +25,61 @@ namespace Arena224
             p.CloseFigure();
             return p;
         }
+        // Real PNG captures from the port, compiled into the Windows application.
+        private static Bitmap LoadCapture(string name) {
+            var assembly = typeof(Artwork).Assembly;
+            using (var stream = assembly.GetManifestResourceStream("Arena." + name + ".png")) {
+                if (stream == null) throw new InvalidDataException(name);
+                using (var png = new Bitmap(stream)) return new Bitmap(png);
+            }
+        }
+        private static readonly Bitmap Title = LoadCapture("Title");
+        private static readonly Bitmap Story = LoadCapture("Story");
+
         internal static void Mark(Graphics g, float x, float y, float side) {
             GraphicsState state = g.Save();
-            g.TranslateTransform(x,y); g.ScaleTransform(side / 64f,side / 64f);
             g.SmoothingMode = SmoothingMode.AntiAlias;
-            using (var p = Curve(new RectangleF(0,0,64,64), 14))
-            using (var bg = new SolidBrush(Ink)) g.FillPath(bg,p);
-            using (var orange = new SolidBrush(Accent)) {
-                g.FillPolygon(orange,new Point[]{new Point(9,43), new Point(32,10), new Point(51,10),
-                    new Point(32,32), new Point(44,32), new Point(19,56), new Point(27,39)});
-                g.FillPolygon(Brushes.White,new Point[]{new Point(47,25),new Point(58,25),
-                    new Point(40,47),new Point(38,47)});
+            g.PixelOffsetMode = PixelOffsetMode.HighQuality;
+            g.InterpolationMode = InterpolationMode.HighQualityBicubic;
+            using (var edge = Curve(new RectangleF(x+side*.04f,y+side*.04f,side*.92f,side*.92f),side*.21f))
+            using (var rim = new Pen(Golden,side*.065f)) {
+                g.SetClip(edge);
+                g.DrawImage(Title,new RectangleF(x,y,side,side),new RectangleF(367,288,153,153),GraphicsUnit.Pixel);
+                g.ResetClip();
+                g.DrawPath(rim,edge);
             }
             g.Restore(state);
         }
+        private static void Panel(Graphics g, Bitmap image, float left, float right,
+                                  float cx, float cy, float span) {
+            const float slant = 43, h = 144;
+            float w = right-left+slant;
+            var state = g.Save();
+            var quad = new PointF[] {new PointF(left+slant,0),new PointF(right+slant,0),
+                                     new PointF(right,h),new PointF(left,h)};
+            using (var path = new GraphicsPath()) {
+                path.AddPolygon(quad);
+                g.SetClip(path,CombineMode.Intersect);
+                float sh = span * h / w;
+                g.DrawImage(image, new RectangleF(left,0,w,h),new RectangleF(cx-span/2,cy-sh/2,span,sh),
+                            GraphicsUnit.Pixel);
+            }
+            g.Restore(state);
+            using (var border = new Pen(Ink,5)) g.DrawLine(border,left+slant,-1,left,h+1);
+            using (var edge = new Pen(Golden,1.7f)) g.DrawLine(edge,left+slant+1,-1,left+1,h+1);
+        }
+
         internal static void Banner(Graphics g, float width, float height) {
-            using (var bg = new LinearGradientBrush(new RectangleF(0,0,width,height),
-                       Ink, Color.FromArgb(30,53,82),0f)) g.FillRectangle(bg,0,0,width,height);
             GraphicsState state = g.Save();
+            g.SetClip(new RectangleF(0,0,width,height),CombineMode.Intersect);
             g.SmoothingMode = SmoothingMode.AntiAlias;
-            g.TranslateTransform(width - 245, 0);
-            using (var faint = new SolidBrush(Color.FromArgb(20,130,180,228)))
-            using (var edge = new Pen(Color.FromArgb(36,183,211,243),1))
-            using (var orange = new SolidBrush(Accent)) {
-                for (int i = 0; i < 6; ++i) {
-                    int x = -115 + 52 * i;
-                    g.FillPolygon(faint, new Point[]{new Point(x,144),new Point(x+88,0),
-                        new Point(x+128,0),new Point(x+40,144)});
-                }
-                for (int i=0;i<6;i++) g.DrawLine(edge,-140+i*18,145,-53+i*18,0);
-                g.FillPolygon(orange,new Point[]{new Point(-103,144), new Point(-15,0),new Point(-10,0),
-                    new Point(-98,144)});
-                g.FillPolygon(orange,new Point[]{new Point(-92,144), new Point(-4,0),new Point(-2,0),
-                    new Point(-90,144)});
-            }
-            // Small schematic of the target handheld with its own lightning symbol.
-            g.TranslateTransform(45,76);
-            g.RotateTransform(-10);
-            using (var shell = Curve(new RectangleF(-88,-40,176,80),36))
-            using (var panel = Curve(new RectangleF(-50,-32,100,64),5))
-            using (var stroke = new Pen(Color.FromArgb(162,185,212),2f))
-            using (var light = new SolidBrush(Color.FromArgb(206,220,236)))
-            using (var bg = new SolidBrush(Color.FromArgb(13,25,42)))
-            using (var screen = new SolidBrush(Color.FromArgb(38,62,90)))
-            using (var orange = new SolidBrush(Accent)) {
-                g.FillPath(bg,shell); g.DrawPath(stroke,shell);
-                g.FillPath(screen,panel);
-                g.FillPolygon(orange, new Point[]{new Point(-22,6),new Point(-3,-23),new Point(16,-23),
-                    new Point(1,-5),new Point(18,-5),new Point(-11,25),new Point(-4,6)});
-                g.FillRectangle(light,-73,-16,18,6); g.FillRectangle(light,-67,-22,6,18);
-                for (int i=0;i<4;i++) {
-                    double a = Math.PI * i / 2;
-                    g.FillEllipse(i==0?orange:light, (float)(64+10*Math.Cos(a))-2.8f,
-                                  (float)(-13+10*Math.Sin(a))-2.8f,5.6f,5.6f);
-                }
-                for(int sign=-1;sign<=1;sign+=2) {
-                    g.DrawEllipse(stroke,sign*63-6,9,12,12);
-                    g.FillEllipse(screen,sign*63-4,11,8,8);
-                }
-            }
+            g.InterpolationMode = InterpolationMode.HighQualityBicubic;
+            g.PixelOffsetMode = PixelOffsetMode.HighQuality;
+            using (var bg = new SolidBrush(Ink)) g.FillRectangle(bg,0,0,width,height);
+            Panel(g,Story,375,517,448,227,394);
+            Panel(g,Title,517,661,444,361,202);
+            Panel(g,Title,661,843,752,213,206);
+            using (var edge = new SolidBrush(Accent)) g.FillRectangle(edge,0,height-3,width,3);
             g.Restore(state);
         }
 #if ICON_BUILD

@@ -1,8 +1,8 @@
 # Dragon Ball Z: Burst Limit para PS Vita
 
-**Arena 224 · EstudioCases** &nbsp; | &nbsp; [English](#english) &nbsp; | &nbsp; [Guía de compilación](BUILDING.md)
+**Arena 224 · Generador 2.24.1 · EstudioCases** &nbsp; | &nbsp; [English](#english) &nbsp; | &nbsp; [Guía de compilación](BUILDING.md)
 
-[**Descargar el generador para Windows x64**](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/download/v2.24/BurstLimitVita-2.24-win64.exe) &nbsp; · &nbsp; [SHA-256](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/download/v2.24/SHA256SUMS.txt) &nbsp; · &nbsp; [Notas de la versión](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/tag/v2.24)
+[**Descargar el generador para Windows x64**](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/download/v2.24.1/BurstLimitVita-2.24.1-win64.exe) &nbsp; · &nbsp; [SHA-256](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/download/v2.24.1/SHA256SUMS.txt) &nbsp; · &nbsp; [Notas de la versión](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/tag/v2.24.1)
 
 Genera **Arena224.vpk** y los datos para tu PS Vita a partir de tu copia europea PAL de Xbox 360. El juego funciona de forma nativa en Vita. El conversor incluye el motor ARM ya compilado y procesa los archivos en tu PC. Puedes usarlo sin instalar el SDK de Vita, Python, un compilador ni un emulador.
 
@@ -20,7 +20,7 @@ Genera **Arena224.vpk** y los datos para tu PS Vita a partir de tu copia europea
 
 ## De la copia PAL a la consola
 
-1. Descarga el **EXE** desde [Releases](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/tag/v2.24). La descarga «Source code» contiene el código del conversor.
+1. Descarga el **EXE** desde [Releases](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/tag/v2.24.1). La descarga «Source code» contiene el código del conversor.
 2. En **Copia del juego**, elige la carpeta, `default.xex` o la ISO. También puedes arrastrarlos a la ventana. Selecciona una carpeta de destino del PC.
 3. Pulsa **Crear VPK y datos**. El conversor identifica la edición, prepara las escenas, los modelos y el sonido, y comprueba el paquete. Espera al mensaje de finalización. Puede tardar bastante, sobre todo con un disco mecánico.
 4. Abre la carpeta generada. **Verificar conversión** permite volver a comprobar el VPK y los 193 archivos externos seleccionando `SHA256SUMS.txt` dentro de esa carpeta.
@@ -72,7 +72,7 @@ Usa una copia legítima que tengas derecho a convertir y conserva los archivos g
 
 ## English
 
-[**Download the Windows x64 builder**](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/download/v2.24/BurstLimitVita-2.24-win64.exe) · [SHA-256](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/download/v2.24/SHA256SUMS.txt)
+[**Download the Windows x64 builder**](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/download/v2.24.1/BurstLimitVita-2.24.1-win64.exe) · [SHA-256](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/download/v2.24.1/SHA256SUMS.txt)
 
 Arena 224 builds a native PS Vita game package from your own **European PAL Xbox 360** copy. The Windows application includes the compiled ARM engine and processes your game files locally. No Vita SDK, compiler, emulator or separate Python installation is required.
 
@@ -84,7 +84,7 @@ Arena 224 builds a native PS Vita game package from your own **European PAL Xbox
 </details>
 
 1. Use 64-bit Windows 10 or 11 with .NET Framework 4.8 and the standard Impact and Arial Bold fonts. Allow 36 GiB free on NTFS or 48 GiB on exFAT. A short path on an SSD is recommended.
-2. Open the EXE from [Releases](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/tag/v2.24). Select a folder containing `default.xex` and `LONG2DATA`, point to `default.xex`, or select a readable XDVDFS ISO. Choose a separate PC output folder and press **Build VPK and data**.
+2. Open the EXE from [Releases](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/tag/v2.24.1). Select a folder containing `default.xex` and `LONG2DATA`, point to `default.xex`, or select a readable XDVDFS ISO. Choose a separate PC output folder and press **Build VPK and data**.
 3. The tool checks ten files against the supported disc revision. It downloads [GyanD's FFmpeg 9.1 Essentials ZIP](https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip) from GitHub if needed. For offline use, put that exact ZIP next to the executable. Leave it zipped.
 4. Wait for completion. **Verify conversion** can recheck the package by reading the generated `SHA256SUMS.txt`. The output is about 12.84 GB. Keep the VPK and all 193 external files together.
 5. Back up your saves and any earlier Arena data. Allow 14 GiB of free space on the homebrew-enabled Vita. Start USB mode in VitaShell for the storage device mounted as `ux0:`. Copy the **contents** of the generated `ux0` folder to its root.

@@ -1,6 +1,6 @@
 # Cómo compilar el generador de Windows
 
-Para **jugar** basta con el [EXE de la versión](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/tag/v2.24) y tu copia PAL. Este documento solo es necesario para modificar o auditar el conversor.
+Para **jugar** basta con el [EXE de la versión](https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port/releases/tag/v2.24.1) y tu copia PAL. Este documento solo es necesario para modificar o auditar el conversor.
 
 ## Qué se compila
 
@@ -15,12 +15,12 @@ Este repositorio contiene el lanzador de Windows, la lectura de la copia PAL, la
 Abre una consola **x64 Native Tools Command Prompt for VS 2022** en la raíz del proyecto. Deja el EXE de la versión en la raíz o ajusta la ruta al archivo.
 
 ```bat
-start "" /wait BurstLimitVita-2.24-win64.exe --extract-core arena224.arm
+start "" /wait BurstLimitVita-2.24.1-win64.exe --extract-core arena224.arm
 certutil -hashfile arena224.arm SHA256
 python -B build.py --work dist\arena224 --core arena224.arm
 ```
 
-La huella SHA-256 esperada del módulo es `35312d92b2587eaae1488cc175e785b33dd3f82bbe224edbeefb46d42d368e83`. Elige una carpeta de trabajo nueva. La salida estará en `dist\arena224\BurstLimitVita-2.24-win64.exe`. Las marcas de tiempo de los compiladores y la versión local del compilador pueden cambiar el SHA-256 del lanzador.
+La huella SHA-256 esperada del módulo es `35312d92b2587eaae1488cc175e785b33dd3f82bbe224edbeefb46d42d368e83`. Elige una carpeta de trabajo nueva. La salida estará en `dist\arena224\BurstLimitVita-2.24.1-win64.exe`. Las marcas de tiempo de los compiladores y la versión local del compilador pueden cambiar el SHA-256 del lanzador.
 
 ## Flujo y comprobaciones
 
@@ -39,10 +39,10 @@ python -B -m unittest discover -s checks -v
 Ejemplos de consola para una copia propia. Esta aplicación gráfica usa `start /wait` en cmd para que el proceso que la invoca espere hasta el final.
 
 ```bat
-start "" /wait BurstLimitVita-2.24-win64.exe --check "D:\Mi copia PAL"
-start "" /wait BurstLimitVita-2.24-win64.exe --build "D:\Mi copia PAL" "D:\Vita"
-start "" /wait BurstLimitVita-2.24-win64.exe --build "D:\Juego PAL.iso" "D:\Vita" --offline
-start "" /wait BurstLimitVita-2.24-win64.exe --verify "D:\Vita\BurstLimitVita"
+start "" /wait BurstLimitVita-2.24.1-win64.exe --check "D:\Mi copia PAL"
+start "" /wait BurstLimitVita-2.24.1-win64.exe --build "D:\Mi copia PAL" "D:\Vita"
+start "" /wait BurstLimitVita-2.24.1-win64.exe --build "D:\Juego PAL.iso" "D:\Vita" --offline
+start "" /wait BurstLimitVita-2.24.1-win64.exe --verify "D:\Vita\BurstLimitVita"
 ```
 
 El registro se guarda en el directorio de destino durante una conversión. Para comprobaciones independientes se usa la carpeta temporal del sistema. La opción `--keep-work` mantiene también el directorio de trabajo, que puede ocupar decenas de GiB y contener datos de tu copia. No lo compartas.

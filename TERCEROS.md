@@ -1,6 +1,6 @@
 # Componentes y procedencia
 
-El generador de Windows integra el motor ARM precompilado de *Arena 224*, elementos de interfaz y los conversores del proyecto de EstudioCases. Las tablas de `converter/index`, `converter/tests` y `converter/vita` describen la revisión compatible, los índices de recursos y las dimensiones que espera el motor. Los archivos de `docs` muestran el generador y capturas del port durante el desarrollo.
+El generador de Windows integra el motor ARM precompilado de *Arena 224*, elementos de interfaz y los conversores del proyecto de EstudioCases. Las tablas de `converter/index`, `converter/tests` y `converter/vita` describen la revisión compatible, los índices de recursos y las dimensiones que espera el motor. Las imágenes de la cabecera y el icono del generador proceden de dos capturas PNG del port, la pantalla de título y una escena de historia. Ambas se incluyen en el EXE y en la carpeta `docs`.
 
 La distribución no es una imagen de juego. Hace falta la copia PAL para producir los archivos de Vita. El ejecutable de Xbox 360 se lee únicamente para identificar la revisión. Los archivos del juego se procesan en el PC del usuario. El único recurso de red del generador es la descarga de vídeo descrita a continuación, que se puede evitar aportando el ZIP indicado. No hay telemetría ni subida de la copia.
 

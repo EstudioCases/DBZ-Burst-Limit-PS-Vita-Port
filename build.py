@@ -12,7 +12,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parent
 WIN = ROOT / "windows"
 SOURCES = json.loads((WIN / "sources.json").read_bytes())
-PROGRAM = "BurstLimitVita-2.24-win64.exe"
+PROGRAM = "BurstLimitVita-2.24.1-win64.exe"
 CORE_SHA = "35312d92b2587eaae1488cc175e785b33dd3f82bbe224edbeefb46d42d368e83"
 HELPERS = ("tools/palvoice.dll", "tools/palbgm.dll", "tools/sound.dll", "tools/stage_encoder.dll",
            "tools/trial_pack.dll", "movie/aix_pcm.exe")
@@ -28,7 +28,7 @@ def upstream(cache, package):
     path = cache / item["name"]
     if not path.exists():
         print("Downloading", path.name, flush=True)
-        request = urllib.request.Request(item["url"], headers={"User-Agent": "Arena224-Build/2.24"})
+        request = urllib.request.Request(item["url"], headers={"User-Agent": "Arena224-Build/2.24.1"})
         with urllib.request.urlopen(request, timeout=100) as stream, path.open("xb") as f:
             shutil.copyfileobj(stream, f, 1024 * 1024)
     if sha(path) != item["sha256"]:
@@ -110,6 +110,8 @@ def launcher(work, blob):
         subprocess.run([csc, "/nologo", "/platform:x64", "/optimize+", "/codepage:65001",
                         "/r:System.Drawing.dll", "/r:System.Windows.Forms.dll",
                         "/r:System.IO.Compression.dll", "/r:System.IO.Compression.FileSystem.dll",
+                        "/resource:" + str(ROOT / "docs/titulo.png") + ",Arena.Title.png",
+                        "/resource:" + str(ROOT / "docs/historia.png") + ",Arena.Story.png",
                         *opts], check=True, cwd=work)
     build("/define:ICON_BUILD", "/target:exe", "/out:IconMaker.exe", WIN / "Artwork.cs")
     subprocess.run([work / "IconMaker.exe", "Arena.ico"], check=True, cwd=work)

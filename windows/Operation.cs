@@ -13,8 +13,8 @@ using System.Threading;
 [assembly: AssemblyTitle("Burst Limit · PS Vita Builder")]
 [assembly: AssemblyCompany("EstudioCases")]
 [assembly: AssemblyProduct("Burst Limit · Arena 224")]
-[assembly: AssemblyVersion("2.24.0.0")]
-[assembly: AssemblyFileVersion("2.24.0.0")]
+[assembly: AssemblyVersion("2.24.1.0")]
+[assembly: AssemblyFileVersion("2.24.1.0")]
 
 namespace Arena224
 {
