@@ -9,7 +9,7 @@ using System.Text;
 using System.Threading;
 using System.Windows.Forms;
 
-namespace Arena224
+namespace Arena227
 {
     internal static class Program
     {
@@ -40,9 +40,9 @@ namespace Arena224
                 if (args.Length == 1 && (args[0] == "--help" || args[0] == "/?")) {
                     MessageBox.Show("--build <PAL> <Output> [--offline] [--keep-work]\n" +
                         "--check <PAL> [--keep-work]\n--verify <BurstLimitVita> [--keep-work]\n" +
-                        "--extract-core <arena224.arm>\n\n" +
+                        "--extract-core <arena227.arm>\n\n" +
                         "https://github.com/EstudioCases/DBZ-Burst-Limit-PS-Vita-Port",
-                        "Arena 224 · Windows x64");
+                        "Arena 227 · Windows x64");
                     return 0;
                 }
                 var parts = args.ToList();

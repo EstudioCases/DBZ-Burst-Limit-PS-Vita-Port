@@ -15,15 +15,18 @@ HERE = Path(__file__).resolve().parent
 WORK = HERE.parent
 BUILD = HERE / "build"
 FILES = json.loads((HERE / "index/banks.json").read_bytes())
-NATIVE = WORK / "core/arena224.arm"
-CORE_HASH = "35312d92b2587eaae1488cc175e785b33dd3f82bbe224edbeefb46d42d368e83"
-BANKS = ("data/crush219.amv", "data/ki219.nau", "data/ult_motion217.amv",
+NATIVE = WORK / "core/arena227.arm"
+CORE_HASH = "d2a0cbbc1769aef2ff36a221e233d91797363d814c7aac74945c6111feb5ac27"
+POSTER = "art/rewards.rgba"
+POSTER_HASH = "13c2e507fc516b03b2dc5791ca9bace6f119d71c8f8ca22ca475dd1903be0348"
+BANKS = ("bank/poses227.b27", "bank/links227.amv", "bank/rush227.amv", "bank/roles227.amv",
+         "data/crush219.amv", "data/ki219.nau", "data/ult_motion217.amv",
          "pieces/cards219.bin", "pieces/carddub219.nau")
 MOVIES = {"OPENING.mp4": 2878, "ENDING.mp4": 7642, "ENDING2.mp4": 7642, "ENDING3.mp4": 7612}
-VPK = "ux0/VPK/Arena224.vpk"
+VPK = "ux0/VPK/Arena227.vpk"
 PREFIX = "ux0/data/BL216/"
 PAYLOAD = [PREFIX + name for name in sorted(FILES) if name not in BANKS]
-PACKAGE = ["eboot.bin", "sce_sys/param.sfo", "sce_sys/icon0.png"] + [
+PACKAGE = ["eboot.bin", "sce_sys/param.sfo", "sce_sys/icon0.png", POSTER] + [
     "bank/" + Path(name).name for name in BANKS]
 
 
@@ -64,8 +67,9 @@ def check_movie(file):
 
 def verify_payload():
     from check_banks import validate_assets
-    if len(FILES) != 198 or len(PAYLOAD) != 193 or sha(NATIVE) != CORE_HASH:
-        raise ValueError("Arena 224")
+    if (len(FILES) != 202 or len(PAYLOAD) != 193 or sha(NATIVE) != CORE_HASH
+            or sha(HERE / POSTER) != POSTER_HASH):
+        raise ValueError("Arena 227")
     for name in MOVIES:
         check_movie(BUILD / "data" / name)
     validate_assets()
@@ -74,6 +78,8 @@ def verify_payload():
 def member_data(name):
     if name == "eboot.bin":
         return NATIVE
+    if name == POSTER:
+        return HERE / name
     if name.startswith("sce_sys/"):
         return BUILD / name
     return BUILD / next(key for key in BANKS if Path(key).name == Path(name).name)
@@ -83,7 +89,7 @@ def write_vpk(path):
     path.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(path, "x", allowZip64=False) as archive:
         for name in PACKAGE:
-            info = zipfile.ZipInfo(name, (2026, 12, 21, 0, 0, 0))
+            info = zipfile.ZipInfo(name, (2026, 12, 27, 0, 0, 0))
             info.create_system = 3
             info.external_attr = (stat.S_IFREG | 0o644) << 16
             archive.writestr(info, member_data(name).read_bytes(),
@@ -95,7 +101,7 @@ def check_vpk(path):
     from sfo import make
     with zipfile.ZipFile(path) as archive:
         if archive.namelist() != PACKAGE:
-            raise ValueError(path.name)
+            raise ValueError("Unexpected VPK layout")
         if hashlib.sha256(archive.read("eboot.bin")).hexdigest() != CORE_HASH:
             raise ValueError("eboot.bin")
         if archive.read("sce_sys/param.sfo") != make():
@@ -103,8 +109,13 @@ def check_vpk(path):
         icon = archive.read("sce_sys/icon0.png")
         if icon[:8] != b"\x89PNG\r\n\x1a\n" or struct.unpack_from(">IIBB", icon, 16) != (128, 128, 8, 3):
             raise ValueError("icon0.png")
+        if hashlib.sha256(archive.read(POSTER)).hexdigest() != POSTER_HASH:
+            raise ValueError(POSTER)
         for key in BANKS:
-            with archive.open("bank/" + Path(key).name) as stream:
+            member = "bank/" + Path(key).name
+            if archive.getinfo(member).file_size != FILES[key][0]:
+                raise ValueError(key)
+            with archive.open(member) as stream:
                 actual = hashlib.file_digest(stream, "sha256").hexdigest()
             if actual != FILES[key][1]:
                 raise ValueError(key)

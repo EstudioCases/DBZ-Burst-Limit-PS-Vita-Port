@@ -790,5 +790,21 @@
   "data/taunt207.bmv": [
     54242500,
     "8bfd093073866492bedb55ffeff166ed0eadb1b0508daed9f9eec6300a126659"
+  ],
+  "bank/poses227.b27": [
+    64564856,
+    "c925c8b298b64ee28bd69b6ca46069941212e900267cfc847b258794b40cc56e"
+  ],
+  "bank/links227.amv": [
+    81753052,
+    "7393e7f3eeecc19d2738a966c46208cda9f6c3b264bfd598f2c45ad7e1357d3b"
+  ],
+  "bank/rush227.amv": [
+    58694276,
+    "29f424eb05d347f447edc4dc2f67199ce5be2dcd48f8410e5f23be376e73bf2e"
+  ],
+  "bank/roles227.amv": [
+    2867480,
+    "057ee9a48b8a815e6cee2a128011bd0be4bd477a187ca13b76a4c41724d2c21f"
   ]
 }

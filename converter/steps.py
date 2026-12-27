@@ -1,4 +1,4 @@
-"""Arena 224 conversion graph. Commands receive only validated local paths."""
+"""Arena 227 conversion graph. Commands receive only validated local paths."""
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -66,6 +66,12 @@ def recipe(source: Path, workers=2):
     add("round_motion", 22, "% --audit", "pack_throws")
     add("finish_motion", 23, "% --audit", "round_motion")
     add("pack_direction", 4, after="finish_motion")
+    # Keep the new UAM1 passes in sequence. Both read the unchanged
+    # working BVG models and the same base motion bank.
+    add("links227", 39, "%", "combo_motion")
+    add("rush227", 52, "%", "links227")
+    add("roles227", 9, "%", "pack_throws")
+    add("poses227", 136, "%", "pack_basic")
     add("pack_basic", 201, "--archive % --out build/basic", "combo_motion")
     add("compact_basic", 72, "build/basic", "pack_basic")
     add("pack_space", 65, "build/basic build/matrices", "compact_basic body_joints")

@@ -79,7 +79,7 @@ class MotionBank:
                     raise ValueError("Truncated #AMM key table")
                 self.entries[i] = (frames, flags, offset)
 
-    def clip(self, index: int) -> Clip:
+    def clip(self, index: int, *, contact_turns=False) -> Clip:
         frames, flags, start = self.entries[index]
         if frames * len(self.names) > 2_000_000:
             raise ValueError("Unreasonable AMM clip dimensions")
@@ -100,6 +100,16 @@ class MotionBank:
                 curve = np.frombuffer(self.buf, ">f4" if kind else ">i2", count * 3, data).reshape(count, 3)
                 # Angles are binary turns. Unwrap before interpolation through +pi / -pi.
                 if kind == 0:
+                    if contact_turns:
+                        # The PAL pose builder reads *unsigned* turns. It
+                        # converts to float radians, truncates back to a
+                        # half angle for the quaternion trig table and only
+                        # then interpolates between authored keys. Both
+                        # float32 roundings matter on exact half turns.
+                        angle = curve.view('>u2').astype(np.float32)
+                        angle *= np.float32(np.pi / 32768.)
+                        angle *= np.float32(32768. / np.pi)
+                        curve = np.floor(angle * .5).astype(np.int32) * 2
                     curve = np.unwrap(curve * (np.pi / 32768), axis=0)
                 values[kind].append(np.column_stack([np.interp(timeline, keys, c) for c in curve.T]))
                 names[kind].append(name)
@@ -110,6 +120,7 @@ class MotionBank:
 
 def read_clip(data: bytes, index=0, record=None) -> Clip:
     return MotionBank(data, record).clip(index)
+
 
 
 @dataclass(frozen=True)
@@ -180,6 +191,7 @@ def read_actions(data: bytes, record=None) -> dict[int, Action]:
             tracks.append(Track(kind, events))
         actions[i] = Action(i, motion, bank, cap, extras, tuple(tracks), bytes(bsk[off:off+48]))
     return actions
+
 
 
 @dataclass

@@ -15,7 +15,7 @@ class GraphChecks(unittest.TestCase):
         self.deps = {name: set(task.requires) for name, task in self.tasks.items()}
 
     def test_graph(self):
-        self.assertEqual(len(self.tasks), 156)
+        self.assertEqual(len(self.tasks), 160)
         order = list(TopologicalSorter(self.deps).static_order())
         self.assertEqual(set(order), set(self.tasks))
         for key in order:
@@ -44,6 +44,10 @@ class GraphChecks(unittest.TestCase):
         for name in ("pack_battle", "pack_rocket", "pack_form_audio"):
             self.assertIn(name, parents("pack_ki_audio206"))
         self.assertIn("stage198", parents("stage_motion"))
+        self.assertIn("pack_basic", parents("poses227"))
+        self.assertIn("pack_throws", parents("roles227"))
+        self.assertIn("combo_motion", parents("links227"))
+        self.assertIn("links227", parents("rush227"))
 
 
 if __name__ == "__main__":

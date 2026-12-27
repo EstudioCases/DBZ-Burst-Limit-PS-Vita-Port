@@ -5,3 +5,4 @@
 # Empty final TSV fields carry meaning. Preserve upstream license notices verbatim.
 *.tsv -whitespace
 licenses/** -text -whitespace
+*.rgba binary

@@ -1,4 +1,4 @@
-"""Empaqueta únicamente los archivos usados por Arena 224."""
+"""Empaqueta únicamente los archivos usados por Arena 227."""
 import hashlib
 from pathlib import Path
 import struct
@@ -12,7 +12,7 @@ else:
 
 ROOT=Path(__file__).resolve().parents[1]
 APP=ROOT/'build'
-ID='BLVIT0224'
+ID='BLVIT0227'
 
 # Códigos de modelo del disco, ordenados como en tools/model_tables.py.
 # Los nombres omiten los ceros iniciales del sufijo.
@@ -42,7 +42,8 @@ def files():
             *[f'data/form{i}_{code}.bvg' for i,codes in FORM_CODES for code in codes],
             'pieces/native208.mot','pieces/piece_dub.nau','pieces/pursuit.bmv',
             'pieces/cards219.bin','pieces/carddub219.nau',
-            'data/front196.pal','data/trial197.pal','data/motion197.pal','data/select198.pal','data/stage198.pal','data/selvoice198.nau','data/picker199.pal','data/versus200.pal','data/cutin.pal','data/rounds.bmv','data/scene_pan.nau','data/fatigue.nau','data/ki219.nau','data/crush219.amv','data/ki206.amv','data/ki_throw.bmv','data/taunt207.bmv']
+            'data/front196.pal','data/trial197.pal','data/motion197.pal','data/select198.pal','data/stage198.pal','data/selvoice198.nau','data/picker199.pal','data/versus200.pal','data/cutin.pal','data/rounds.bmv','data/scene_pan.nau','data/fatigue.nau','data/ki219.nau','data/crush219.amv','data/ki206.amv','data/ki_throw.bmv','data/taunt207.bmv',
+            'bank/poses227.b27','bank/links227.amv','bank/rush227.amv','bank/roles227.amv']
 
 def title_ok(data):
     # TITLE_ID is a string in the SFO key table, not a match in the display title.

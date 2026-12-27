@@ -1,6 +1,15 @@
-# Trofeos de Arena 224
+# Trofeos de Arena 227
 
-En el mapa de Crónicas Z pulsa Triángulo para abrir las recompensas y otra vez Triángulo para ver los trofeos. Cambia de página con izquierda, derecha, L, R o tocando cada mitad de la pantalla.
+En el menú principal abre **Recompensas** y pulsa **Triángulo** para ver los trofeos. Desde el mapa de Crónicas Z puedes pulsar Triángulo dos veces. El juego conserva la posición de cada lista al pasar de una a otra.
+
+| Acción | Control |
+| --- | --- |
+| Cambiar entre todos, conseguidos y pendientes | L o R |
+| Seleccionar un trofeo | Arriba, abajo o toca la fila |
+| Cambiar de página en la lista | Izquierda o derecha |
+| Ver los detalles | Cruz o toca la fila seleccionada |
+| Pasar al trofeo anterior o siguiente con los detalles abiertos | Izquierda o derecha |
+| Volver a la lista o salir | Círculo |
 
 Hay 42 trofeos de bronce, 5 de plata y 3 de oro. Para conseguir el platino hacen falta los 50, incluidos los dos de Ad Hoc local. La colección se guarda en el juego, sin conexión con PSN.
 

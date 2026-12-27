@@ -105,7 +105,7 @@ def source(cp,actor):
     prepared=yamcha(raw,bank,act,moves) if code=='YMC' else (bank,act)
     return bsk,act,bank,hands,moves,aliases,extra,prepared
 
-def compile_row(cp,inp,model,root):
+def compile_row(cp,inp,model,root,linked=False,*,rush=False):
     from combo_motion import make_model, np
     bsk,act,_,hands,moves,aliases,extra,(bank,prepared)=inp
     i,aid,form=(int(model[k]) for k in ('model','actor','code'))
@@ -115,7 +115,7 @@ def compile_row(cp,inp,model,root):
         # La rama de agarre del conversor AMV reconoce los indicadores
         # de contacto 0x02 en 1300 y 1812. Proporcionar allí las acciones
         # completas de 1303 y 1815, y conservar sus BSK PAL en el directorio.
-        translated={1303:1300,1815:1812}
+        translated={s:(s-3 if s in (1303,1815) else s) for s in moves}
     else:translated={s:s for s in moves}
     keys={translated[s]:translated[moves[s]] for s in moves}
     actions=prepared.copy()
@@ -144,7 +144,7 @@ def compile_row(cp,inp,model,root):
         base={s:(air,first,pose,count,hits) for s,air,first,pose,count,hits
               in struct.iter_unpack('<HHIIHH',f.read(16*h[3]))}
         palette=f.tell()
-        for k,s in enumerate(sorted(moves)):
+        for k,s in enumerate(sorted(moves,key=translated.get)):
             slot,air,first,p,count,hits=struct.unpack_from('<HHIIHH',body,start+16*k)
             assert slot==translated[s] and air==translated[moves[s]]
             replacing=s in REPLACE.get(code,())
@@ -153,7 +153,8 @@ def compile_row(cp,inp,model,root):
                 ground=s-512
                 assert base[s][0]==s and base[s][2]==base[ground][2]
                 assert base[s][3:]==(count,hits)
-            else:assert hits==(1 if code=='CEL' else 0)
+            elif rush:assert hits==1 and s in (1290,1802)
+            else:assert hits==(1 if code=='CEL' and (not linked or s in (1303,1815)) else 0)
             labels.extend(struct.pack('<HHIIHH',s,moves[s],first,p,count,hits))
             tag=aliases[s]
             if tag:
@@ -167,7 +168,7 @@ def compile_row(cp,inp,model,root):
             rows.append((i,aid,form,s,moves[s],act[s].motion,count,hits,tag,summary[k][-1],
                          act[s].extra_motions[2],int(replacing)))
     if all(aliases.values()):return b'',0,rows
-    assert not any(aliases.values()) and poses==samples
+    assert not any(aliases.values()) and (poses<=samples if rush else poses==samples)
     return (body[:24]+labels+body[frames:]+receive.tobytes()+plane+body[data:frames],poses,rows)
 
 def build(path,tmp):
