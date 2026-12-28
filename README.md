@@ -17,7 +17,7 @@ Genera **Arena228.vpk** y los datos para tu PS Vita a partir de tu copia europea
 ## Jugar por Internet con EC Play 2.1
 
 1. Activa el Wi-Fi de la Vita y entra en **Versus → Batalla online**. Para jugar en la misma habitación sin cuenta sigue disponible **Ad Hoc**. Ambos jugadores necesitan Arena 228.
-2. Pulsa **Iniciar sesión** o **Crear cuenta**. La cuenta es la misma que en la web. Guarda la clave de recuperación en privado cuando aparezca. **Usar un código** permite entrar con el código de 12 caracteres de *Vincular mod* en la ficha.
+2. Pulsa **Iniciar sesión** o **Crear cuenta**. Toca **Contraseña** o selecciónala con **X**. El teclado integrado admite la pantalla táctil y los botones. Pulsa **Triángulo** para aceptar el campo. Guarda la clave de recuperación en privado cuando aparezca. **Usar un código** permite entrar con el código de 12 caracteres de *Vincular mod* en la ficha.
 3. Elige **Partida rápida** o **Crear sala privada**. En una sala privada, comparte solo el código de sala de **10 caracteres** con tu rival. El otro jugador elige **Entrar con código**.
 4. Al conectar, cada jugador pulsa **Estoy listo**. Elegid luchadores y escenario. Al terminar el combate podéis volver a la sala para repetir o cambiar de personaje.
 
@@ -118,7 +118,7 @@ Arena 228 builds a native PS Vita game package from your own **European PAL Xbox
 ## Playing online with EC Play 2.1
 
 1. Connect the Vita to Wi-Fi and open **Versus → Online battle**. Both players need Arena 228. Local Ad Hoc works without an account.
-2. Sign in with your EstudioCases ID or create an account on the Vita. Keep the recovery key private. Alternatively, select **Use a code** for the 12-character account link code from *Vincular mod* on the game page.
+2. Sign in with your EstudioCases ID or create an account on the Vita. Tap **Password** or select it with **X** to open the in-game keyboard. Use touch or buttons, then press **Triangle** to accept the field. Keep the recovery key private. Alternatively, select **Use a code** for the 12-character account link code from *Vincular mod* on the game page.
 3. Select **Quick match** or **Create private room**. Share only the **10-character room code** with your opponent. They should select **Join with a code**.
 4. Both players select **Ready** to pick fighters and a stage. Return to the room for a rematch.
 

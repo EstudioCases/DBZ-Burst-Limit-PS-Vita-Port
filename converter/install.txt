@@ -28,6 +28,8 @@ principal. Consulta la lista de comandos para los atajos L + Cuadrado y
 R + Cuadrado. Para jugar con otra persona, instalad Arena 228 en ambas Vita.
 En Versus, Ad Hoc sigue disponible sin cuenta. Batalla online usa EC Play 2.1.
 Entra con tu ID o crea una cuenta. Guarda la clave de recuperación en privado.
+Toca Contraseña o pulsa X para usar el teclado integrado. L cambia mayúsculas
+y R alterna letras, símbolos y tildes. Cuadrado borra y Triángulo acepta.
 También puedes usar el código temporal de 12 caracteres de Vincular mod.
 Para jugar, busca rival o crea una sala y comparte su código de 10 caracteres.
 Los dos jugadores deben estar listos. La conexión directa requiere UDP.
@@ -66,6 +68,8 @@ With default controls, Square opens Versus from the title and main menu.
 See the command list for L + Square and R + Square. Use Arena 228 on both Vitas.
 Versus still offers Ad Hoc without an account. Online battle uses EC Play 2.1.
 Sign in with your ID or create an account. Keep the recovery key private.
+Tap Password or press X to open the in-game keyboard. L changes case and R
+cycles letters, symbols and accents. Square deletes and Triangle confirms.
 You can also use the optional 12-character code from Vincular mod.
 Find an opponent or create a room and share its 10-character code.
 Both players must be ready. Direct play requires UDP connectivity.

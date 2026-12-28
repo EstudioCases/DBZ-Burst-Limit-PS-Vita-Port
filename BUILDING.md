@@ -20,7 +20,7 @@ certutil -hashfile arena228.arm SHA256
 python -B build.py --work dist\arena228 --core arena228.arm
 ```
 
-La huella SHA-256 esperada del módulo es `852cce50e026d9b030e9aacc34ae3ad292583db860218dce98be632bc288c3cc`. Elige una carpeta de trabajo nueva. La salida estará en `dist\arena228\BurstLimitVita-2.28.0-win64.exe`. Las marcas de tiempo de los compiladores y la versión local del compilador pueden cambiar el SHA-256 del lanzador.
+La huella SHA-256 esperada del módulo es `eed96871255d4dfd4439893760f728eb501b3cd7b1bb673039ea6f98b5fd2408`. Elige una carpeta de trabajo nueva. La salida estará en `dist\arena228\BurstLimitVita-2.28.0-win64.exe`. Las marcas de tiempo de los compiladores y la versión local del compilador pueden cambiar el SHA-256 del lanzador.
 
 ## Flujo y comprobaciones
 

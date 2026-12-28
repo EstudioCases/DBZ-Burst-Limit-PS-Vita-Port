@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent
 WIN = ROOT / "windows"
 SOURCES = json.loads((WIN / "sources.json").read_bytes())
 PROGRAM = "BurstLimitVita-2.28.0-win64.exe"
-CORE_SHA = "852cce50e026d9b030e9aacc34ae3ad292583db860218dce98be632bc288c3cc"
+CORE_SHA = "eed96871255d4dfd4439893760f728eb501b3cd7b1bb673039ea6f98b5fd2408"
 HELPERS = ("tools/palvoice.dll", "tools/palbgm.dll", "tools/sound.dll", "tools/stage_encoder.dll",
            "tools/trial_pack.dll", "movie/aix_pcm.exe")
 

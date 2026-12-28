@@ -6,6 +6,10 @@
 
 **¿Necesito una cuenta para jugar?** Solo para **Versus → Batalla online** y para enviar el progreso a EstudioCases Network. La historia, los modos locales, los trofeos guardados en la Vita y Ad Hoc siguen funcionando sin cuenta.
 
+**¿Cómo escribo la contraseña?** Toca el campo o selecciónalo con **X**. Se abre un teclado dentro del juego. Toca las letras o muévete con la cruceta y pulsa **X**. **L** cambia las mayúsculas y **R** alterna entre letras, símbolos y acentos. **Cuadrado** borra un carácter, **Triángulo** acepta el campo y **Círculo** descarta la edición. También puedes tocar los botones de la pantalla.
+
+**Teclado Vita** es opcional y permite usar otros alfabetos cuando el sistema lo admite. Si el diálogo de la consola falla, puedes seguir escribiendo con el teclado integrado. La contraseña y la clave de recuperación aparecen enmascaradas al introducirlas. Evita transmitir la pantalla durante el acceso y el registro.
+
 **¿Cómo entro en una sala?** Usad Arena 228 en las dos consolas. Conecta la Vita al Wi-Fi, abre Batalla online e inicia sesión o crea una cuenta. Para buscar un oponente elige **Partida rápida**. Para jugar con alguien conocido, crea una sala privada, comunícale el código y espera a que elija **Entrar con código**. Cuando los dos aparezcáis en la sala, pulsad **Estoy listo** para seleccionar personajes y escenario. Al terminar podéis volver a la sala para otra partida.
 
 ![Sala de espera en la pantalla de Vita con dos jugadores de prueba](sala228.png)
@@ -37,6 +41,10 @@
 **Queda comprobar el juego entre dos PS Vita físicas en redes distintas**, incluidos la latencia, el rendimiento y el sonido del micrófono. Las capturas son de desarrollo en Vita3K con perfiles de prueba. Los resultados del emulador no permiten asegurar una tasa de imágenes por segundo en la consola.
 
 ## English
+
+**Entering a password.** Tap the field or press **X**. The built-in keyboard opens inside the game. Tap a key or use the D-pad and **X**. **L** changes case and **R** cycles through letters, symbols and accents. **Square** deletes one character, **Triangle** accepts the field and **Circle** discards your changes.
+
+**Vita keyboard** is optional for other alphabets. If the system dialog is unavailable, you can keep typing in the game. Passwords and recovery keys are masked during entry. Avoid sharing the screen while signing in or registering.
 
 **Starting a match.** Use Arena 228 on both systems. Connect to Wi-Fi and open **Versus → Online battle**. Sign in or create your account on the Vita. Select **Quick match** or create a private room. Only share its **10-character room code** with your opponent. They should select **Join with a code**. Both players choose **Ready**, then select fighters and a stage. Return to the room for a rematch.
 
