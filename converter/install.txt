@@ -1,11 +1,11 @@
-DRAGON BALL Z: BURST LIMIT   /   PS VITA   /   ARENA 227
-EstudioCases   ·   Edición PAL de Xbox 360   ·   BLVIT0227
+DRAGON BALL Z: BURST LIMIT   /   PS VITA   /   ARENA 228
+EstudioCases   ·   Edición PAL de Xbox 360   ·   BLVIT0228
 
 ESPAÑOL
 
-ACTUALIZACIÓN DESDE ARENA 223, 224, 225 O 226
+ACTUALIZACIÓN DESDE ARENA 223 A 227
 Si ya tienes los 193 archivos compatibles en ux0:data/BL216 y el juego
-funciona, basta con copiar e instalar ux0:VPK/Arena227.vpk. Reserva 800 MiB
+funciona, basta con copiar e instalar ux0:VPK/Arena228.vpk. Reserva 800 MiB
 libres antes de copiarlo. Puedes mantener la burbuja anterior. Las versiones
 comparten partida, ajustes y trofeos locales. Guarda una copia de los archivos
 ux0:data/BLVIT0219.* antes de actualizar. No borres la carpeta BL216.
@@ -15,26 +15,36 @@ INSTALACIÓN COMPLETA
 2. En VitaShell, selecciona como dispositivo USB la tarjeta que corresponde
    a ux0: y pulsa SELECT. Espera a que aparezca la unidad en Windows.
 3. Copia el CONTENIDO de la carpeta ux0 a la raíz de la tarjeta. Debes ver
-   ux0:VPK/Arena227.vpk, ux0:data/BL216/data/ y ux0:data/BL216/pieces/.
+   ux0:VPK/Arena228.vpk, ux0:data/BL216/data/ y ux0:data/BL216/pieces/.
    Evita crear una segunda carpeta ux0 dentro de la primera.
 4. Espera a que termine la copia, expulsa la unidad desde Windows y cierra
-   el USB en VitaShell. Abre ux0:VPK/Arena227.vpk y confirma la instalación.
-5. Inicia Burst Limit - Arena 227 desde LiveArea. Puedes jugar sin el PC
+   el USB en VitaShell. Abre ux0:VPK/Arena228.vpk y confirma la instalación.
+5. Inicia Burst Limit - Arena 228 desde LiveArea. Puedes jugar sin el PC
    y sin instalar el SDK de Vita. Mantén los datos en su ubicación.
 
 En local, toca el reloj o el símbolo de pausa para pausar y reanudar.
 Con el mando predeterminado, Cuadrado abre Versus desde el título y el menú
 principal. Consulta la lista de comandos para los atajos L + Cuadrado y
-R + Cuadrado. Para jugar en Ad Hoc instala la 227 en ambas consolas.
-Los trofeos son locales. Dos objetivos requieren una segunda Vita.
+R + Cuadrado. Para jugar con otra persona, instalad Arena 228 en ambas Vita.
+En Versus, Ad Hoc sigue disponible sin cuenta. Batalla online usa EC Play 2.1.
+Entra con tu ID o crea una cuenta. Guarda la clave de recuperación en privado.
+También puedes usar el código temporal de 12 caracteres de Vincular mod.
+Para jugar, busca rival o crea una sala y comparte su código de 10 caracteres.
+Los dos jugadores deben estar listos. La conexión directa requiere UDP.
+La sincronización de trofeos es opcional. Los dos objetivos de partidas
+multijugador admiten tanto Ad Hoc como Internet. El micrófono empieza apagado.
+Si recuerdas el acceso con una clave local, mantén en privado BLVIT0219.ec0 y
+BLVIT0219.ec1. Para cerrar la sesión abre el perfil en Batalla online.
+Colección de EstudioCases, independiente de PSN
+https://estudiocases-trofeos.laboleradelgaming.workers.dev/#/trofeos/burst-limit-vita
 Si faltan datos, verifica la carpeta generada en el PC mediante SHA256SUMS.txt.
 Usa tu copia legítima y conserva el VPK y los datos para uso personal.
 
 ENGLISH
 
-UPDATING FROM ARENA 223, 224, 225 OR 226
+UPDATING FROM ARENA 223 TO 227
 If your game works and the 193 compatible files are already in ux0:data/BL216,
-copy and install only ux0:VPK/Arena227.vpk. Allow 800 MiB of free space before
+copy and install only ux0:VPK/Arena228.vpk. Allow 800 MiB of free space before
 copying. The previous bubble can stay installed. Both versions use the same
 saves, settings and local trophies. Back up ux0:data/BLVIT0219.* before you
 update. Keep the BL216 directory in place.
@@ -44,17 +54,26 @@ FULL INSTALLATION
 2. In VitaShell, select the USB device corresponding to ux0: and press SELECT.
    Wait for the drive to appear in Windows.
 3. Copy the CONTENTS of the ux0 folder to the root of the memory card. Check
-   for ux0:VPK/Arena227.vpk, ux0:data/BL216/data/ and ux0:data/BL216/pieces/.
+   for ux0:VPK/Arena228.vpk, ux0:data/BL216/data/ and ux0:data/BL216/pieces/.
    Avoid nesting a second ux0 directory inside the first.
 4. Wait for the transfer to finish, eject the drive in Windows and exit
-   USB mode in VitaShell. Open ux0:VPK/Arena227.vpk and confirm installation.
-5. Launch Burst Limit - Arena 227 from LiveArea. You can play without a PC
+   USB mode in VitaShell. Open ux0:VPK/Arena228.vpk and confirm installation.
+5. Launch Burst Limit - Arena 228 from LiveArea. You can play without a PC
    or the Vita SDK. Keep the data files in place.
 
 In local play, tap the timer or the pause symbol to pause and resume.
 With default controls, Square opens Versus from the title and main menu.
-See the command list for L + Square and R + Square. Ad Hoc play requires
-Arena 227 on both consoles. Trophies are local and two require a second Vita.
+See the command list for L + Square and R + Square. Use Arena 228 on both Vitas.
+Versus still offers Ad Hoc without an account. Online battle uses EC Play 2.1.
+Sign in with your ID or create an account. Keep the recovery key private.
+You can also use the optional 12-character code from Vincular mod.
+Find an opponent or create a room and share its 10-character code.
+Both players must be ready. Direct play requires UDP connectivity.
+Trophy sync is optional. The two multiplayer goals accept Ad Hoc and online.
+Your microphone is off by default. Keep BLVIT0219.ec0 and BLVIT0219.ec1 private
+if you choose to remember access with a local key. Sign out from your profile.
+The EstudioCases collection is independent of PSN
+https://estudiocases-trofeos.laboleradelgaming.workers.dev/#/trofeos/burst-limit-vita
 If files are missing, use the PC tool to verify the generated SHA256SUMS.txt.
 Use your own legitimate copy and keep the VPK and data for personal use.
 

@@ -12,11 +12,11 @@ using System.Threading;
 
 [assembly: AssemblyTitle("Burst Limit · PS Vita Builder")]
 [assembly: AssemblyCompany("EstudioCases")]
-[assembly: AssemblyProduct("Burst Limit · Arena 227")]
-[assembly: AssemblyVersion("2.27.0.0")]
-[assembly: AssemblyFileVersion("2.27.0.0")]
+[assembly: AssemblyProduct("Burst Limit · Arena 228")]
+[assembly: AssemblyVersion("2.28.0.0")]
+[assembly: AssemblyFileVersion("2.28.0.0")]
 
-namespace Arena227
+namespace Arena228
 {
     internal sealed class WorkerGroup : IDisposable
     {
@@ -131,7 +131,7 @@ namespace Arena227
         internal static void CopyCore(string destination) {
             using (Stream src = Payload())
             using (var kit = new ZipArchive(src, ZipArchiveMode.Read)) {
-                var member = kit.GetEntry("core/arena227.arm");
+                var member = kit.GetEntry("core/arena228.arm");
                 if (member == null) throw new InvalidDataException("core");
                 using (var input = member.Open())
                 using (var file = File.Open(destination, FileMode.CreateNew, FileAccess.Write, FileShare.None))
@@ -212,7 +212,7 @@ namespace Arena227
             }
         }
         internal int Run(Request spec, CancellationToken token) {
-            string job = "Arena227-" + DateTime.Now.ToString("yyyyMMdd-HHmmss") + "-" +
+            string job = "Arena228-" + DateTime.Now.ToString("yyyyMMdd-HHmmss") + "-" +
                 Guid.NewGuid().ToString("N").Substring(0, 10);
             string working = null;
             int rc = 1;
@@ -239,7 +239,7 @@ namespace Arena227
                 working = scratch;
                 log = new StreamWriter(new FileStream(LogPath, FileMode.CreateNew, FileAccess.Write, FileShare.Read),
                                        new UTF8Encoding(false)) { AutoFlush = true };
-                log.WriteLine("Arena 227 | " + spec.Mode + " | " + DateTime.UtcNow.ToString("o"));
+                log.WriteLine("Arena 228 | " + spec.Mode + " | " + DateTime.UtcNow.ToString("o"));
                 Stage(working, token);
                 rc = Execute(spec, working, source, parent, token);
                 if (rc != 0 || pendingTag == null) {

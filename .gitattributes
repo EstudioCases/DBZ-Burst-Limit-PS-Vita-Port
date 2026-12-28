@@ -6,3 +6,4 @@
 *.tsv -whitespace
 licenses/** -text -whitespace
 *.rgba binary
+converter/licenses/** -text -whitespace

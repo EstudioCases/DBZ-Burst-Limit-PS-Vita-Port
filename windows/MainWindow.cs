@@ -11,7 +11,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Arena227
+namespace Arena228
 {
     internal sealed class ActionButton : Button
     {
@@ -253,13 +253,13 @@ namespace Arena227
                 "1. Selecciona tu edición PAL europea de Xbox 360. Puedes usar una carpeta que contenga default.xex y LONG2DATA o una ISO XDVDFS legible.\n\n" +
                 "2. Elige un destino en el PC. Necesitas 36 GiB libres en NTFS o 48 GiB en otras unidades. Se crea una carpeta nueva. Si ya existe, se añade un número.\n\n" +
                 "3. El conversor comprueba el disco y descarga FFmpeg 9.1 de GyanD desde GitHub (119 MB). Para trabajar sin Internet coloca ffmpeg-9.1-essentials_build.zip junto al programa. Se comprueba su SHA-256 antes de usarlo.\n\n" +
-                "4. Guarda tus partidas. Si tienes los datos de Arena 223 a 226, instala solo Arena227.vpk. Para una instalación completa reserva 14 GiB y sigue LEEME.txt.\n\n" +
-                "Todos los archivos del juego se procesan en tu PC. Conserva el resultado para uso personal. Los trofeos son locales y el multijugador es Ad Hoc.",
+                "4. Guarda tus partidas. Si tienes los datos de Arena 223 a 227, instala solo Arena228.vpk. Para una instalación completa reserva 14 GiB y sigue LEEME.txt.\n\n" +
+                "Todos los archivos del juego se procesan en tu PC. Conserva el resultado para uso personal. Versus incluye Ad Hoc y Batalla online. Sincronizar los trofeos es opcional.",
                 "1. Select your European PAL Xbox 360 copy. Use a folder containing default.xex and LONG2DATA or a readable XDVDFS ISO.\n\n" +
                 "2. Select a destination on the PC with 36 GiB free on NTFS or 48 GiB on other drives. A new numbered folder is created if needed.\n\n" +
                 "3. After checking your disc, the tool downloads FFmpeg 9.1 from GyanD on GitHub (119 MB). For offline use place ffmpeg-9.1-essentials_build.zip next to this application. Its SHA-256 is checked before use.\n\n" +
-                "4. Back up your saves. If you have the data from Arena 223 to 226, install only Arena227.vpk. For a full install, allow 14 GiB and follow LEEME.txt.\n\n" +
-                "Game files are processed on your PC. Keep the output for personal use. Trophies are local and multiplayer is Ad Hoc.");
+                "4. Back up your saves. If you have the data from Arena 223 to 227, install only Arena228.vpk. For a full install, allow 14 GiB and follow LEEME.txt.\n\n" +
+                "Game files are processed on your PC. Keep the output for personal use. Versus includes Ad Hoc and Online battle. Trophy sync is optional.");
             MessageBox.Show(this,body,T("Cómo preparar el juego","Preparing the game"),MessageBoxButtons.OK,MessageBoxIcon.Information);
         }
         private string ErrorMessage() {
@@ -389,7 +389,7 @@ namespace Arena227
             Write(g,T("FFmpeg 9.1 se descarga de GitHub (119 MB) si no aportas el ZIP.",
                       "FFmpeg 9.1 downloads from GitHub (119 MB) unless you supply the ZIP."),
                       40,552,526,26,13,Artwork.Muted);
-            Write(g,"EstudioCases  /  Arena 227",562,552,222,26,13,Artwork.Muted,true,true);
+            Write(g,"EstudioCases  /  Arena 228",562,552,222,26,13,Artwork.Muted,true,true);
         }
     }
 }

@@ -3,9 +3,9 @@ import sys
 import struct
 from pathlib import Path
 def make():
-    strings={"APP_VER":("02.27",8),"CATEGORY":("gd",4),"STITLE":("Burst Limit Arena",52),
-             "TITLE":("Burst Limit - Arena 227",128),
-             "TITLE_ID":("BLVIT0227",12),"VERSION":("02.27",8),
+    strings={"APP_VER":("02.28",8),"CATEGORY":("gd",4),"STITLE":("Burst Limit Arena",52),
+             "TITLE":("Burst Limit - Arena 228",128),
+             "TITLE_ID":("BLVIT0228",12),"VERSION":("02.28",8),
              "PSP2_SYSTEM_VER":(0x03570000,4),"ATTRIBUTE":(0,4),"PARENTAL_LEVEL":(0,4)}
     table,keys,data=bytearray(),bytearray(),bytearray()
     for k,(v,cap) in sorted(strings.items()):

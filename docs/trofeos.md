@@ -1,4 +1,4 @@
-# Trofeos de Arena 227
+# Trofeos de Arena 228
 
 En el menú principal abre **Recompensas** y pulsa **Triángulo** para ver los trofeos. Desde el mapa de Crónicas Z puedes pulsar Triángulo dos veces. El juego conserva la posición de cada lista al pasar de una a otra.
 
@@ -11,7 +11,8 @@ En el menú principal abre **Recompensas** y pulsa **Triángulo** para ver los t
 | Pasar al trofeo anterior o siguiente con los detalles abiertos | Izquierda o derecha |
 | Volver a la lista o salir | Círculo |
 
-Hay 42 trofeos de bronce, 5 de plata y 3 de oro. Para conseguir el platino hacen falta los 50, incluidos los dos de Ad Hoc local. La colección se guarda en el juego, sin conexión con PSN.
+Hay 42 trofeos de bronce, 5 de plata y 3 de oro. Al conseguir los 50 se obtiene el platino. La colección local continúa disponible sin cuenta. En Versus, abre Batalla online y activa la sincronización si quieres ver tu progreso en [EstudioCases Network](https://estudiocases-trofeos.laboleradelgaming.workers.dev/#/trofeos/burst-limit-vita). La colección es independiente de PSN.
+Los encuentros de Ad Hoc e Internet se suman al confirmar los dos luchadores y el escenario. Abrir la sala o cancelarla antes de la selección no suma partidas.
 
 | N.º | Trofeo | Grado | Objetivo |
 |---:|---|---|---|
@@ -46,8 +47,8 @@ Hay 42 trofeos de bronce, 5 de plata y 3 de oro. Para conseguir el platino hacen
 | 028 | Poderosos aliados | Bronce | Desbloquea a todos los personajes aliados. |
 | 029 | Desbloqueo definitivo | Bronce | Desbloquea todos los ataques definitivos de un personaje. |
 | 030 | Guerrero definitivo | Bronce | Desbloquea todos los ataques definitivos de todos los personajes. |
-| 031 | Luchador mundial | Bronce | Únete a diez partidas por Ad Hoc. |
-| 032 | Guerrero mundial | Bronce | Crea diez partidas por Ad Hoc. |
+| 031 | Luchador mundial | Bronce | Únete a diez partidas por Ad Hoc o Internet. |
+| 032 | Guerrero mundial | Bronce | Crea diez partidas por Ad Hoc o Internet. |
 | 033 | Luchador (predeterminado) | Bronce | Juega en el modo prueba de supervivencia (drama predeterminado) |
 | 034 | Luchador (personalizado) | Bronce | Juega en el modo prueba de supervivencia (drama personalizado) |
 | 035 | Superviviente (predeterminado) | Plata | Juega en el modo prueba de supervivencia (drama predeter.) y derrota a 50 enemigos. |

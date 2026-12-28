@@ -31,7 +31,7 @@ def sha(path):
 def download(target, progress):
     for attempt in range(3):
         try:
-            request = urllib.request.Request(URL, headers={"User-Agent": "EstudioCases-Arena/2.27"})
+            request = urllib.request.Request(URL, headers={"User-Agent": "EstudioCases-Arena/2.28"})
             context = ssl.create_default_context()
             with urllib.request.urlopen(request, timeout=55, context=context) as response:
                 if not response.url.startswith("https://"):

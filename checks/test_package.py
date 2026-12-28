@@ -26,10 +26,12 @@ class PackageChecks(unittest.TestCase):
         self.assertEqual(sum(name.startswith(vita.PREFIX + "pieces/") for name in vita.PAYLOAD), 3)
         self.assertEqual(len(check_banks.bank_layout()), 58)
         self.assertTrue(check_banks.title_ok(sfo.make()))
-        self.assertIn(b"BLVIT0227", sfo.make())
-        self.assertIn(b"02.27", sfo.make())
-        self.assertEqual(vita.VPK, "ux0/VPK/Arena227.vpk")
-        self.assertEqual(len(set(vita.PACKAGE)), 13)
+        self.assertIn(b"BLVIT0228", sfo.make())
+        self.assertIn(b"02.28", sfo.make())
+        self.assertEqual(vita.VPK, "ux0/VPK/Arena228.vpk")
+        self.assertEqual(len(set(vita.PACKAGE)), 14)
+        self.assertIn(vita.NOTICE, vita.PACKAGE)
+        self.assertEqual(vita.sha(vita.member_data(vita.NOTICE)), vita.NOTICE_HASH)
         self.assertEqual(vita.sha(ROOT / vita.POSTER), vita.POSTER_HASH)
         self.assertEqual({k for k in vita.BANKS if k.startswith("bank/")},
                          {"bank/roles227.amv", "bank/links227.amv", "bank/rush227.amv",
@@ -96,7 +98,7 @@ class PackageChecks(unittest.TestCase):
         icon = b"\x89PNG\r\n\x1a\n" + bytes(8) + struct.pack(">IIBB", 128, 128, 8, 3)
         files = {path: (4, hashlib.sha256(b"test").hexdigest()) for path in vita.BANKS}
         poster = (ROOT / vita.POSTER).read_bytes()
-        def sample(corrupt=None, art=poster, absent=False, engine=exe):
+        def sample(corrupt=None, art=poster, absent=False, engine=exe, licenses=(ROOT / vita.NOTICE).read_bytes()):
             blob = io.BytesIO()
             with zipfile.ZipFile(blob, "w") as z:
                 z.writestr("eboot.bin", engine)
@@ -104,6 +106,7 @@ class PackageChecks(unittest.TestCase):
                 z.writestr("sce_sys/icon0.png", icon)
                 if not absent:
                     z.writestr(vita.POSTER, art)
+                z.writestr(vita.NOTICE, licenses)
                 for key in vita.BANKS:
                     z.writestr("bank/" + Path(key).name, b"fail" if key == corrupt else b"test")
             blob.seek(0)
@@ -115,6 +118,8 @@ class PackageChecks(unittest.TestCase):
                     vita.check_vpk(sample(corrupt=key))
             with self.assertRaisesRegex(ValueError, "eboot.bin"):
                 vita.check_vpk(sample(engine=b"wrong-engine"))
+            with self.assertRaisesRegex(ValueError, "EC228.txt"):
+                vita.check_vpk(sample(licenses=b"unexpected"))
             with self.assertRaisesRegex(ValueError, "rewards.rgba"):
                 vita.check_vpk(sample(art=b"unexpected"))
             with self.assertRaises(ValueError):

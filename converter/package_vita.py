@@ -15,18 +15,20 @@ HERE = Path(__file__).resolve().parent
 WORK = HERE.parent
 BUILD = HERE / "build"
 FILES = json.loads((HERE / "index/banks.json").read_bytes())
-NATIVE = WORK / "core/arena227.arm"
-CORE_HASH = "d2a0cbbc1769aef2ff36a221e233d91797363d814c7aac74945c6111feb5ac27"
+NATIVE = WORK / "core/arena228.arm"
+CORE_HASH = "852cce50e026d9b030e9aacc34ae3ad292583db860218dce98be632bc288c3cc"
+NOTICE = "licenses/EC228.txt"
+NOTICE_HASH = "833adb1f9fa96ae457f8023bea4187aff5a0be7d60c57d2db3c9858697512e84"
 POSTER = "art/rewards.rgba"
 POSTER_HASH = "13c2e507fc516b03b2dc5791ca9bace6f119d71c8f8ca22ca475dd1903be0348"
 BANKS = ("bank/poses227.b27", "bank/links227.amv", "bank/rush227.amv", "bank/roles227.amv",
          "data/crush219.amv", "data/ki219.nau", "data/ult_motion217.amv",
          "pieces/cards219.bin", "pieces/carddub219.nau")
 MOVIES = {"OPENING.mp4": 2878, "ENDING.mp4": 7642, "ENDING2.mp4": 7642, "ENDING3.mp4": 7612}
-VPK = "ux0/VPK/Arena227.vpk"
+VPK = "ux0/VPK/Arena228.vpk"
 PREFIX = "ux0/data/BL216/"
 PAYLOAD = [PREFIX + name for name in sorted(FILES) if name not in BANKS]
-PACKAGE = ["eboot.bin", "sce_sys/param.sfo", "sce_sys/icon0.png", POSTER] + [
+PACKAGE = ["eboot.bin", "sce_sys/param.sfo", "sce_sys/icon0.png", POSTER, NOTICE] + [
     "bank/" + Path(name).name for name in BANKS]
 
 
@@ -69,7 +71,7 @@ def verify_payload():
     from check_banks import validate_assets
     if (len(FILES) != 202 or len(PAYLOAD) != 193 or sha(NATIVE) != CORE_HASH
             or sha(HERE / POSTER) != POSTER_HASH):
-        raise ValueError("Arena 227")
+        raise ValueError("Arena 228")
     for name in MOVIES:
         check_movie(BUILD / "data" / name)
     validate_assets()
@@ -78,7 +80,7 @@ def verify_payload():
 def member_data(name):
     if name == "eboot.bin":
         return NATIVE
-    if name == POSTER:
+    if name in (POSTER, NOTICE):
         return HERE / name
     if name.startswith("sce_sys/"):
         return BUILD / name
@@ -89,7 +91,7 @@ def write_vpk(path):
     path.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(path, "x", allowZip64=False) as archive:
         for name in PACKAGE:
-            info = zipfile.ZipInfo(name, (2026, 12, 27, 0, 0, 0))
+            info = zipfile.ZipInfo(name, (2026, 12, 28, 0, 0, 0))
             info.create_system = 3
             info.external_attr = (stat.S_IFREG | 0o644) << 16
             archive.writestr(info, member_data(name).read_bytes(),
@@ -111,6 +113,8 @@ def check_vpk(path):
             raise ValueError("icon0.png")
         if hashlib.sha256(archive.read(POSTER)).hexdigest() != POSTER_HASH:
             raise ValueError(POSTER)
+        if hashlib.sha256(archive.read(NOTICE)).hexdigest() != NOTICE_HASH:
+            raise ValueError(NOTICE)
         for key in BANKS:
             member = "bank/" + Path(key).name
             if archive.getinfo(member).file_size != FILES[key][0]:

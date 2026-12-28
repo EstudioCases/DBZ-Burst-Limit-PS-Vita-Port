@@ -1,4 +1,4 @@
-"""Empaqueta únicamente los archivos usados por Arena 227."""
+"""Empaqueta únicamente los archivos usados por Arena 228."""
 import hashlib
 from pathlib import Path
 import struct
@@ -12,7 +12,7 @@ else:
 
 ROOT=Path(__file__).resolve().parents[1]
 APP=ROOT/'build'
-ID='BLVIT0227'
+ID='BLVIT0228'
 
 # Códigos de modelo del disco, ordenados como en tools/model_tables.py.
 # Los nombres omiten los ceros iniciales del sufijo.

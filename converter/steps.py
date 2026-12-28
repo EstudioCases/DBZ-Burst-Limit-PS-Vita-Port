@@ -1,4 +1,4 @@
-"""Arena 227 conversion graph. Commands receive only validated local paths."""
+"""Arena 228 conversion graph. Commands receive only validated local paths."""
 from dataclasses import dataclass
 from pathlib import Path
 

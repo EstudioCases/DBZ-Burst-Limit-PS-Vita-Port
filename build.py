@@ -12,8 +12,8 @@ import zipfile
 ROOT = Path(__file__).resolve().parent
 WIN = ROOT / "windows"
 SOURCES = json.loads((WIN / "sources.json").read_bytes())
-PROGRAM = "BurstLimitVita-2.27.0-win64.exe"
-CORE_SHA = "d2a0cbbc1769aef2ff36a221e233d91797363d814c7aac74945c6111feb5ac27"
+PROGRAM = "BurstLimitVita-2.28.0-win64.exe"
+CORE_SHA = "852cce50e026d9b030e9aacc34ae3ad292583db860218dce98be632bc288c3cc"
 HELPERS = ("tools/palvoice.dll", "tools/palbgm.dll", "tools/sound.dll", "tools/stage_encoder.dll",
            "tools/trial_pack.dll", "movie/aix_pcm.exe")
 
@@ -28,7 +28,7 @@ def upstream(cache, package):
     path = cache / item["name"]
     if not path.exists():
         print("Downloading", path.name, flush=True)
-        request = urllib.request.Request(item["url"], headers={"User-Agent": "Arena227-Build/2.27.0"})
+        request = urllib.request.Request(item["url"], headers={"User-Agent": "Arena228-Build/2.28.0"})
         with urllib.request.urlopen(request, timeout=100) as stream, path.open("xb") as f:
             shutil.copyfileobj(stream, f, 1024 * 1024)
     if sha(path) != item["sha256"]:
@@ -56,10 +56,10 @@ def runtime(dest, cache):
 
 def prepare(work, core, cache):
     if sha(core) != CORE_SHA:
-        raise ValueError("This release requires the Arena 227 ARM module.")
+        raise ValueError("This release requires the Arena 228 ARM module.")
     kit = work / "kit"
     (kit / "core").mkdir(parents=True)
-    shutil.copyfile(core, kit / "core/arena227.arm")
+    shutil.copyfile(core, kit / "core/arena228.arm")
     code = ROOT / "converter"
     for src in code.rglob("*"):
         if not src.is_file() or src.suffix not in {".py", ".h", ".json", ".txt", ".tsv"}:
@@ -122,7 +122,7 @@ def launcher(work, blob):
     build("/define:ICON_BUILD", "/target:exe", "/out:IconMaker.exe", WIN / "Artwork.cs")
     subprocess.run([work / "IconMaker.exe", "Arena.ico"], check=True, cwd=work)
     (work / "Identity.cs").write_text(
-        'namespace Arena227 { internal static class BuildIdentity { internal const string PayloadHash = "'
+        'namespace Arena228 { internal static class BuildIdentity { internal const string PayloadHash = "'
         + sha(blob) + '"; } }\n', encoding="ascii")
     build("/target:winexe", "/out:" + PROGRAM, "/win32icon:Arena.ico",
           "/win32manifest:" + str(WIN / "app.manifest"), "/resource:Payload.zip,Arena.Payload",
@@ -135,7 +135,7 @@ def launcher(work, blob):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--work", type=Path, required=True, help="New, empty build directory")
-    parser.add_argument("--core", type=Path, required=True, help="Prebuilt Arena 227 ARM module")
+    parser.add_argument("--core", type=Path, required=True, help="Prebuilt Arena 228 ARM module")
     parser.add_argument("--cache", type=Path, default=ROOT / ".cache")
     opts = parser.parse_args()
     work = opts.work.resolve()

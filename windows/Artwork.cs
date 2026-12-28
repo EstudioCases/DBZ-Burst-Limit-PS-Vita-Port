@@ -5,7 +5,7 @@ using System.Drawing.Drawing2D;
 using System.Drawing.Imaging;
 using System.IO;
 
-namespace Arena227
+namespace Arena228
 {
     internal static class Artwork
     {
